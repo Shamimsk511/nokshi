@@ -1,0 +1,1275 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Shamim Reza | Laravel developer &amp; business software, Shariatpur</title>
+<meta name="description" content="Shamim Reza (শামীম রেজা) builds business software for Bangladeshi traders: KarbarX ERP, NirmanX, PawnaX, KarigorX and KhabarX. Laravel, Blade and AdminLTE, from 20 years in the tiles and sanitary trade in Shariatpur.">
+<meta name="author" content="Shamim Reza">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#7B2A22">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="icon-180.png" type="image/png" sizes="180x180">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" as="image" href="photo.jpg">
+<link rel="canonical" href="https://shamim.karbarx.com/">
+<link rel="alternate" hreflang="en" href="https://shamim.karbarx.com/">
+<link rel="alternate" hreflang="x-default" href="https://shamim.karbarx.com/">
+<!-- share previews (Facebook, WhatsApp, LinkedIn, X) -->
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Shamim Reza | Business software from the shop counter">
+<meta property="og:description" content="Laravel developer from Shariatpur building ERP, B2B and ledger software for Bangladeshi traders.">
+<meta property="og:url" content="https://shamim.karbarx.com/">
+<meta property="og:site_name" content="Shamim Reza">
+<meta property="og:image" content="https://shamim.karbarx.com/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Shamim Reza, stitched in nakshi kantha over a Bangladeshi village">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="bn_BD">
+<meta property="profile:first_name" content="Shamim">
+<meta property="profile:last_name" content="Reza">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shamim.karbarx.com/og.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Shamim Reza",
+  "alternateName": "শামীম রেজা",
+  "jobTitle": "Business software developer",
+  "description": "Builds business software for Bangladeshi traders after twenty years in the tiles and sanitary trade.",
+  "url": "https://shamim.karbarx.com/",
+  "image": "https://shamim.karbarx.com/photo.jpg",
+  "email": "mailto:karbarxtechnologies@gmail.com",
+  "telephone": "+8801970598449",
+  "address": { "@type": "PostalAddress", "addressLocality": "Shariatpur", "addressCountry": "BD" },
+  "sameAs": ["https://www.linkedin.com/in/shamimsk/", "https://wa.me/8801970598449"],
+  "worksFor": { "@type": "Organization", "name": "KarbarX Technologies", "url": "https://karbarx.com" },
+  "knowsAbout": ["Laravel", "Blade", "AdminLTE", "MySQL replication", "Cloudflare", "Ubuntu servers", "ERP software", "Retail and wholesale business", "Tiles and sanitary trade"],
+  "knowsLanguage": ["bn", "en"],
+  "owns": [
+    { "@type": "SoftwareApplication", "name": "KarbarX", "applicationCategory": "BusinessApplication", "url": "https://karbarx.com", "description": "ERP for small and medium traders in Bangladesh." },
+    { "@type": "SoftwareApplication", "name": "NirmanX", "applicationCategory": "BusinessApplication", "description": "B2B building-materials marketplace for shopkeepers." },
+    { "@type": "SoftwareApplication", "name": "PawnaX", "applicationCategory": "FinanceApplication", "description": "Digital baaki khata (credit ledger) with SMS reminders." },
+    { "@type": "SoftwareApplication", "name": "KarigorX", "applicationCategory": "BusinessApplication", "description": "Hire and pay construction mistris and contractors." },
+    { "@type": "SoftwareApplication", "name": "KhabarX", "applicationCategory": "LifestyleApplication", "description": "Home-cooked meal subscriptions." },
+    { "@type": "SoftwareApplication", "name": "Srijonshil", "applicationCategory": "BusinessApplication", "url": "https://srijonshil.karbarx.com", "description": "Management platform for small NGOs." }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Kalam:wght@400;700&family=Tiro+Bangla&display=swap">
+<style>
+/* Scene: a living Bangladeshi village stitched like a nakshi kantha.
+   Fixed sky (driven by browser time + sun maths), village layers on the left and right
+   that drift apart as you scroll, random seasonal weather, glass "kantha" panels on top. */
+:root {
+  --thread: #F6EDD3;
+  --thread-soft: #EEEBD9;
+  --krishnachura: #E2553A;
+  --kodom: #EDC04A;
+  --leaf: #3E8E3A;
+  --grass: #2F6E33;
+  --grass-deep: #1E4F25;
+  --water: #2C6E86;
+  --mud: #B9764A;
+  --straw: #D7A443;
+  --display: "Kalam", "Hind Siliguri", cursive;
+  --body: "Hind Siliguri", "Noto Sans Bengali", system-ui, sans-serif;
+  --bangla: "Tiro Bangla", "Hind Siliguri", serif;
+  --gutter: max(16px, env(safe-area-inset-left, 0px));
+  /* set by JS */
+  --sky-top: #3f8fd6; --sky-mid: #8fc4ec; --sky-bot: #d8ecf5;
+  --land-filter: none;
+  --sh-x: 0px; --sh-sx: 1; --sh-op: .3;
+  --night: 0; --stars: 0; --cloud: #fbf6ea;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: #0c1633;
+  color: var(--thread);
+  font-family: var(--body);
+  font-size: 18px;
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
+
+/* ───────── scene ───────── */
+.scene { position: fixed; inset: 0; pointer-events: none; z-index: 0; overflow: hidden; }
+.sky { position: absolute; inset: 0; background: linear-gradient(180deg, var(--sky-top) 0%, var(--sky-mid) 55%, var(--sky-bot) 100%); transition: background 2s linear; }
+.stars { position: absolute; inset: 0 0 30% 0; opacity: var(--stars); transition: opacity 2s; }
+.stars i { position: absolute; width: 2px; height: 2px; border-radius: 50%; background: #fff; box-shadow: 0 0 4px #fff; }
+.sun, .moon { position: absolute; left: 0; top: 0; border-radius: 50%; will-change: transform; transition: opacity 1.5s; }
+.sun { width: 92px; height: 92px; margin: -46px 0 0 -46px; background: radial-gradient(circle, #fff8d6 0 28%, #ffd76a 42%, rgba(255,190,80,.45) 58%, rgba(255,170,60,0) 72%); }
+.sun::after { content: ""; position: absolute; inset: 17px; border-radius: 50%; border: 2px dashed rgba(255,250,230,.75); }
+.moon { width: 54px; height: 54px; margin: -27px 0 0 -27px; background: radial-gradient(circle at 38% 38%, #fffbe9, #e9e2c6 60%, #cfc6a6); box-shadow: 0 0 40px 10px rgba(255,248,220,.25); }
+.moon::after { content: ""; position: absolute; inset: 6px; border-radius: 50%; border: 1.5px dashed rgba(120,110,80,.5); }
+.clouds { position: absolute; inset: 0 0 35% 0; }
+.cloud { position: absolute; left: 0; color: var(--cloud); will-change: transform; animation: drift linear infinite; transition: color 2s; }
+.cloud svg { display: block; width: 100%; height: auto; }
+@keyframes drift { from { transform: translateX(-30vw); } to { transform: translateX(130vw); } }
+
+.birds { position: absolute; top: 18%; left: 0; width: 120px; opacity: 0; animation: fly 38s linear infinite; }
+body[data-day="1"][data-calm="1"] .birds { opacity: .8; }
+@keyframes fly { from { transform: translate(-15vw, 0); } 50% { transform: translate(55vw, -6vh); } to { transform: translate(120vw, 2vh); } }
+.birds path { fill: none; stroke: #1d2a33; stroke-width: 2; stroke-linecap: round; animation: flap .6s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center; }
+@keyframes flap { to { transform: scaleY(.45); } }
+
+.kite { position: absolute; top: 14%; right: 22%; width: 70px; opacity: 0; transform-origin: 50% 100%; animation: kite 6s ease-in-out infinite alternate; }
+body[data-day="1"][data-calm="1"] .kite { opacity: 1; }
+@keyframes kite { from { transform: rotate(-6deg) translateY(0); } to { transform: rotate(7deg) translateY(-14px); } }
+
+.land { position: absolute; bottom: 0; will-change: transform; filter: var(--land-filter); transition: filter 2s; }
+.land svg { display: block; width: 100%; height: auto; overflow: visible; }
+.far  { left: -5%; right: -5%; }
+.l-mid  { left: 0;  width: min(46vw, 640px); }
+.l-near { left: 0;  width: min(34vw, 470px); }
+.r-mid  { right: 0; width: min(48vw, 660px); }
+.r-near { right: 0; width: min(34vw, 470px); }
+
+/* stitched drawing language */
+.st   { fill: none; stroke: var(--thread); stroke-width: 1.6; stroke-dasharray: 5 4; stroke-linecap: round; stroke-linejoin: round; }
+.st.t { stroke-width: 1.2; stroke-dasharray: 3 3.5; }
+.st.d { stroke: rgba(60,35,15,.6); }
+.st.r { stroke: var(--krishnachura); }
+.st.y { stroke: var(--kodom); }
+.sh { fill: #0b1a10; opacity: var(--sh-op); transform-box: fill-box; transform-origin: center; transform: translateX(var(--sh-x)) scaleX(var(--sh-sx)); transition: transform 2s, opacity 2s; }
+.lamp { opacity: var(--night); transition: opacity 2s; }
+.sway { transform-box: view-box; animation: sway 5s ease-in-out infinite alternate; }
+.sway.b { animation-duration: 6.5s; animation-delay: -2s; }
+@keyframes sway { from { transform: rotate(-2.2deg); } to { transform: rotate(2.4deg); } }
+.bob { animation: bob 4s ease-in-out infinite alternate; }
+@keyframes bob { from { transform: translateY(0) rotate(-.6deg); } to { transform: translateY(5px) rotate(.8deg); } }
+.smoke { animation: smoke 7s ease-in-out infinite; opacity: .7; }
+@keyframes smoke { 0% { transform: translateY(6px); opacity: 0; } 30% { opacity: .7; } 100% { transform: translateY(-26px) translateX(8px); opacity: 0; } }
+.season { display: none; }
+body[data-season="shorot"] .s-shorot,
+body[data-season="hemonto"] .s-hemonto,
+body[data-season="sheet"] .s-sheet,
+body[data-season="borsha"] .s-borsha,
+body[data-season="grishmo"] .s-grishmo,
+body[data-season="boshonto"] .s-boshonto { display: inline; }
+
+.fog { position: absolute; inset: 30% -20% 0 -20%; opacity: 0; transition: opacity 3s; }
+.fog i { position: absolute; left: 0; right: 0; height: 40%; background: radial-gradient(ellipse at 50% 50%, rgba(235,238,240,.85), rgba(235,238,240,0) 70%); filter: blur(10px); animation: fogdrift 40s ease-in-out infinite alternate; }
+.fog i:nth-child(1) { top: 20%; }
+.fog i:nth-child(2) { top: 50%; animation-duration: 55s; animation-direction: alternate-reverse; }
+.fog i:nth-child(3) { top: 70%; animation-duration: 33s; }
+@keyframes fogdrift { from { transform: translateX(-12%); } to { transform: translateX(12%); } }
+#fx { position: absolute; inset: 0; width: 100%; height: 100%; }
+.flash { position: absolute; inset: 0; background: #eef3ff; opacity: 0; }
+.flash.on { animation: flash .9s ease-out; }
+@keyframes flash { 0% { opacity: 0; } 8% { opacity: .75; } 16% { opacity: .1; } 24% { opacity: .55; } 100% { opacity: 0; } }
+
+/* ───────── content ───────── */
+.page { position: relative; z-index: 2; padding-inline: var(--gutter); }
+.wrap { max-width: 860px; margin: 0 auto; display: grid; gap: 36px; padding-block: 0 140px; }
+
+.panel {
+  position: relative;
+  padding: 44px 44px 40px;
+  border-radius: 22px;
+  background: var(--k-rows-soft, none) 0 0 / 44px 12px, var(--pcloth, rgba(12, 34, 21, .62));
+  -webkit-backdrop-filter: blur(16px) saturate(1.25);
+  backdrop-filter: blur(16px) saturate(1.25);
+  box-shadow: 0 30px 70px -30px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.08);
+  min-width: 0;
+}
+.panel::before { content: ""; position: absolute; inset: 9px; border: 1.6px dashed rgba(246,237,211,.5); border-radius: 15px; pointer-events: none; }
+.panel.kq-on::before { display: none; }
+.kq { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; }
+.panel > :not(.kq) { position: relative; z-index: 1; }
+.panel, .kantha { text-shadow: 0 1px 2px rgba(0,0,0,.55); }
+.btn { text-shadow: none; }
+
+.hero { min-height: 100svh; display: grid; place-items: center; padding-block: 48px 64px; }
+.hero .panel { text-align: center; padding-block: 34px 40px; max-width: 720px; width: 100%; }
+.status {
+  display: inline-flex; font-weight: 500; max-width: 100%; align-items: center; gap: 10px; flex-wrap: nowrap; justify-content: center;
+  padding: 6px 16px; border-radius: 999px; font-size: .9rem;
+  background: rgba(246,237,211,.1); border: 1px dashed rgba(246,237,211,.45);
+  font-family: var(--bangla);
+}
+.status .dot { width: 8px; height: 8px; border-radius: 50%; background: #7CE38B; box-shadow: 0 0 0 0 rgba(124,227,139,.6); animation: pulse 2s infinite; }
+@keyframes pulse { to { box-shadow: 0 0 0 10px rgba(124,227,139,0); } }
+.name { display: block; width: 100%; max-width: 560px; margin: 14px auto 0; height: auto; overflow: visible; }
+.name text { font-family: var(--display); font-weight: 700; text-anchor: middle; fill: rgba(246,237,211,.92); paint-order: stroke; stroke: var(--thread); stroke-width: 1.6; stroke-dasharray: 3.6 3.2; stroke-linecap: round; stroke-linejoin: round; }
+.name text.bn-name { font-family: var(--bangla); font-weight: 400; fill: var(--kodom); stroke: none; animation: none; }
+#needle { transition: opacity 1.2s ease, transform 1.2s ease; }
+/* once the outline is built from the font, it replaces the SVG text */
+.name.sewn text.en { visibility: hidden; }
+#nameSew .fill { fill: rgba(246,237,211,.94); }
+#nameSew .seam { fill: none; stroke: var(--krishnachura); stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.tagline { margin: 10px auto 0; max-width: 32ch; font-family: var(--display); font-size: clamp(1.25rem, 3vw, 1.6rem); line-height: 1.45; text-wrap: balance; }
+.tagline-bn { margin: 10px auto 0; max-width: 40ch; color: var(--kodom); font-family: var(--bangla); text-wrap: balance; }
+.ctas { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-top: 26px; }
+.btn { display: inline-flex; align-items: center; gap: 8px; border-radius: 999px; padding: 11px 26px; font-weight: 600; text-decoration: none; transition: transform .2s, background-color .2s, color .2s; }
+.btn.solid { background: var(--kodom); color: #2a1a06; }
+.btn.ghost { color: var(--thread); border: 1.6px dashed var(--thread); }
+.btn:hover { transform: translateY(-2px); }
+.btn.ghost:hover { background: rgba(246,237,211,.12); }
+a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid var(--kodom); outline-offset: 3px; }
+.stack { display: flex; justify-content: center; gap: 18px; margin: 26px 0 0; padding: 0; list-style: none; color: var(--thread-soft); }
+.stack li { display: grid; place-items: center; }
+.stack .bi { width: 24px; height: 24px; }
+.scroll-cue { margin-top: 26px; font-size: .85rem; color: var(--thread-soft); font-family: var(--bangla); }
+.scroll-cue::after { content: ""; display: block; width: 2px; height: 28px; margin: 6px auto 0; background: repeating-linear-gradient(var(--thread) 0 5px, transparent 5px 9px); animation: cue 1.6s ease-in-out infinite; }
+@keyframes cue { 50% { transform: translateY(8px); opacity: .5; } }
+
+.eyebrow { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; margin-bottom: 22px; }
+.stitch-h { margin: 0; line-height: 1; flex: 1 1 260px; }
+.stitch-svg { display: block; width: 100%; max-width: 440px; height: auto; overflow: visible; }
+.stitch-svg text { font-family: var(--display); font-weight: 700; font-size: 44px; fill: var(--thread); paint-order: stroke; stroke: var(--kodom); stroke-width: 2.4; stroke-dasharray: 3.2 3; stroke-linecap: round; stroke-linejoin: round; }
+.bn { margin: 0; color: var(--kodom); font-family: var(--bangla); font-size: 1.1rem; }
+
+/* brand icons are single-colour masks, so they take the thread colour */
+.bi { display: inline-block; width: 30px; height: 30px; background: currentColor; -webkit-mask: var(--i) center / contain no-repeat; mask: var(--i) center / contain no-repeat; }
+.pict { width: 34px; height: 34px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+/* ── kantha cloth: sari base, running-stitch rows, lotus medallion, stitched border ── */
+.kantha {
+  --cloth: #22305E;
+  --edge: var(--thread);
+  --accent: var(--kodom);
+  position: relative;
+  border-radius: 10px;
+  background:
+    var(--k-lotus, none) right -46px top -46px / 124px no-repeat,
+    var(--k-buti, none) right 16px bottom 16px / 26px no-repeat,
+    var(--k-rows, none) 0 0 / 44px 12px,
+    var(--cloth);
+  box-shadow: 0 14px 30px -16px rgba(0,0,0,.7);
+  color: var(--thread);
+  min-width: 0;
+}
+.kantha::before, .kantha::after { content: ""; position: absolute; pointer-events: none; border-radius: 6px; }
+.kantha::before { inset: 7px; border: 2px dashed var(--edge); opacity: .8; }
+.kantha::after  { inset: 12px; border: 1.5px dotted var(--accent); opacity: .7; }
+.k-indigo   { --cloth: #22305E; --accent: var(--kodom); }
+.k-madder   { --cloth: #7B2A22; --accent: var(--kodom); }
+.k-leaf     { --cloth: #1E4A2C; --accent: #F2876C; }
+.k-turmeric { --cloth: #6E4B12; --accent: #F2876C; }
+.k-plum     { --cloth: #4B2342; --accent: var(--kodom); }
+.k-teal     { --cloth: #17494D; --accent: #F2876C; }
+
+/* small cloth pieces: stitch rows only, the medallion is for the big cards */
+.timeline .kantha, .flow .kantha, .tools .kantha { background: var(--k-rows, none) 0 0 / 44px 12px, var(--cloth); }
+.tools .kantha { background: var(--k-buti, none) right 8px top 8px / 16px no-repeat, var(--k-rows, none) 0 0 / 44px 12px, var(--cloth); }
+
+/* story */
+.story { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 28px; align-items: center; margin-bottom: 30px; }
+.photo { width: 150px; aspect-ratio: 1; border: 2px dashed var(--kodom); border-radius: 50%; padding: 8px; outline: 2px dashed var(--thread); outline-offset: 5px; }
+.photo img { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; display: block; }
+.story p { margin: 0; max-width: 46ch; font-size: 1.12rem; line-height: 1.6; }
+.timeline { position: relative; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 0; padding: 0; list-style: none; }
+.timeline::before { content: ""; position: absolute; left: 10%; right: 10%; top: 31px; border-top: 2px dashed var(--kodom); }
+.timeline li { position: relative; display: grid; justify-items: center; text-align: center; gap: 6px; }
+.timeline .node { width: 62px; height: 62px; display: grid; place-items: center; border-radius: 50%; }
+.timeline .node::before { inset: 4px; border-radius: 50%; }
+.timeline .node::after { display: none; }
+.timeline b { font-family: var(--display); font-size: 1.15rem; color: var(--kodom); line-height: 1.1; }
+.timeline span { font-size: .92rem; line-height: 1.4; color: var(--thread-soft); }
+
+/* products */
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; }
+.cards > .card:last-child:nth-child(3n+1) { grid-column: 1 / -1; min-height: 0; }
+.card { display: flex; flex-direction: column; gap: 6px; padding: 26px 24px 24px; min-height: 210px; }
+.card .pict { width: 40px; height: 40px; color: var(--accent); margin-bottom: 6px; }
+.card h3 { margin: 0; font-family: var(--display); font-size: 1.6rem; line-height: 1.15; }
+.card h3 span { font-family: var(--bangla); font-size: 1rem; font-weight: 400; color: var(--accent); margin-left: 6px; }
+.card p { margin: 0; font-size: 1.02rem; color: var(--thread-soft); max-width: 26ch; }
+.card a, .card .note { margin-top: auto; padding-top: 12px; color: var(--thread); font-weight: 500; position: relative; z-index: 1; }
+.card a { text-decoration: underline dashed var(--accent); text-underline-offset: 5px; text-decoration-thickness: 2px; word-break: break-word; }
+.card a:hover { color: var(--accent); }
+
+/* ship flow */
+.flow { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0; margin: 0; padding: 0; list-style: none; }
+.flow li { position: relative; display: grid; justify-items: center; text-align: center; gap: 8px; padding-inline: 6px; }
+.flow li + li::before { content: ""; position: absolute; top: 40px; left: calc(-50% + 46px); right: calc(50% + 50px); border-top: 2px dashed var(--kodom); }
+.flow li + li::after { content: ""; position: absolute; top: 35px; right: calc(50% + 41px); border: 6px solid transparent; border-right: 0; border-left: 9px solid var(--kodom); }
+.flow .tile { width: 80px; height: 80px; display: grid; place-items: center; gap: 2px; grid-auto-flow: column; }
+.flow .tile .bi { width: 26px; height: 26px; }
+.flow b { font-family: var(--display); font-size: 1.1rem; line-height: 1.15; }
+.flow span { font-size: .92rem; color: var(--thread-soft); line-height: 1.35; }
+.repl { display: inline-flex; align-items: center; gap: 4px; }
+.repl .pict { width: 26px; height: 26px; }
+
+/* work + skills */
+.trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 0; padding: 0; list-style: none; }
+.trio li.kantha { background: var(--k-buti, none) right 16px bottom 16px / 22px no-repeat, var(--k-lotus, none) center / 150px no-repeat, var(--k-rows, none) 0 0 / 44px 12px, var(--cloth); }
+.trio li { display: grid; justify-items: center; text-align: center; gap: 10px; padding: 26px 16px 22px; }
+.trio .pict { width: 40px; height: 40px; color: var(--accent); }
+.trio b { font-family: var(--display); font-size: 1.15rem; line-height: 1.25; }
+.tools { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 14px; margin: 0; padding: 0; list-style: none; }
+.tools li { display: grid; justify-items: center; align-content: center; gap: 8px; aspect-ratio: 1; padding: 12px; text-align: center; font-size: .9rem; font-weight: 500; line-height: 1.2; }
+.tools .bi, .tools .pict { width: 32px; height: 32px; color: var(--accent); }
+.tools .blade { font-family: ui-monospace, Menlo, monospace; font-weight: 700; font-size: 1.1rem; color: var(--accent); line-height: 32px; }
+
+.contact { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 28px; }
+.contact p { margin: 0; display: inline-flex; align-items: center; gap: 8px; color: var(--thread-soft); }
+.contact .pict { width: 24px; height: 24px; color: var(--kodom); }
+.btn .bi, .btn .pict { width: 18px; height: 18px; color: inherit; }
+.btn.wa { background: #25D366; color: #052e14; }
+.ctas-l { display: flex; flex-wrap: wrap; gap: 12px; }
+.ctas-l .btn.ghost { background: rgba(0,0,0,.18); overflow-wrap: anywhere; }
+footer { text-align: center; font-family: var(--display); color: var(--thread); text-shadow: 0 1px 8px rgba(0,0,0,.6); }
+footer svg { width: 44px; height: 40px; display: block; margin: 0 auto 6px; }
+
+/* sky control pill */
+.sky-ctl {
+  position: fixed; z-index: 5; left: 50%; bottom: max(14px, env(safe-area-inset-bottom, 0px));
+  transform: translateX(-50%);
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap; justify-content: center;
+  max-width: calc(100vw - 32px);
+  padding: 8px 10px 8px 16px; border-radius: 999px;
+  background: rgba(10, 24, 16, .72); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+  border: 1px dashed rgba(246,237,211,.4);
+  font-family: var(--bangla); font-size: .88rem;
+  box-shadow: 0 10px 30px -10px rgba(0,0,0,.6);
+}
+.sky-ctl output { white-space: nowrap; }
+.sky-ctl input[type=range] { width: 130px; accent-color: var(--kodom); }
+.sky-ctl button { white-space: nowrap; font: inherit; color: var(--thread); background: rgba(246,237,211,.1); border: 1px dashed rgba(246,237,211,.5); border-radius: 999px; padding: 4px 12px; cursor: pointer; }
+.sky-ctl button:hover { background: rgba(246,237,211,.2); }
+.sky-ctl button[aria-pressed="true"] { background: var(--kodom); color: #2a1a06; border-style: solid; }
+
+@media (max-width: 760px) {
+  body { font-size: 16px; }
+  .panel { padding: 40px 30px 34px; }
+  .story { grid-template-columns: minmax(0, 1fr); justify-items: center; text-align: center; }
+  .timeline, .flow { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  .timeline::before { left: 31px; right: auto; top: 8px; bottom: 8px; border-top: 0; border-left: 2px dashed var(--kodom); }
+  .timeline li, .flow li { grid-template-columns: auto minmax(0, 1fr); justify-items: start; text-align: left; column-gap: 16px; row-gap: 0; align-items: center; }
+  .timeline li .node, .flow li .tile { grid-row: span 2; }
+  .flow li + li::before, .flow li + li::after { display: none; }
+  .trio { grid-template-columns: minmax(0, 1fr); }
+  .ctas-l .btn { width: 100%; justify-content: center; font-size: .92rem; padding-inline: 14px; }
+  .tools { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .l-mid { width: 70vw; } .r-mid { width: 74vw; }
+  .l-near, .r-near { width: 48vw; }
+  .sky-ctl { border-radius: 18px; gap: 8px; padding: 6px 8px; flex-wrap: nowrap; }
+  .sky-ctl output { display: none; }
+  .sky-ctl input[type=range] { width: 120px; }
+  .status { border-radius: 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cloud, .birds, .kite, .sway, .bob, .smoke, .fog i, .status .dot, .scroll-cue::after { animation: none !important; }
+}
+</style>
+</head>
+<body data-season="hemonto" data-day="1" data-calm="1">
+
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="cloud" viewBox="0 0 160 80">
+      <path d="M22 66 Q6 64 10 50 Q12 36 30 38 Q30 18 52 18 Q64 2 86 10 Q104 0 118 16 Q140 14 142 34 Q158 38 152 54 Q150 66 134 66 Z" fill="currentColor"/>
+      <path d="M22 66 Q6 64 10 50 Q12 36 30 38 Q30 18 52 18 Q64 2 86 10 Q104 0 118 16 Q140 14 142 34 Q158 38 152 54 Q150 66 134 66 Z" fill="none" stroke="rgba(80,90,110,.45)" stroke-width="1.4" stroke-dasharray="4 3.5" stroke-linecap="round" transform="translate(80 40) scale(.92) translate(-80 -40)"/>
+    </symbol>
+    <symbol id="flower" viewBox="-30 -30 60 60">
+      <g fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="3 2.5" stroke-linecap="round">
+        <ellipse cy="-15" rx="6" ry="11"/><ellipse cy="-15" rx="6" ry="11" transform="rotate(45)"/>
+        <ellipse cy="-15" rx="6" ry="11" transform="rotate(90)"/><ellipse cy="-15" rx="6" ry="11" transform="rotate(135)"/>
+        <ellipse cy="-15" rx="6" ry="11" transform="rotate(180)"/><ellipse cy="-15" rx="6" ry="11" transform="rotate(225)"/>
+        <ellipse cy="-15" rx="6" ry="11" transform="rotate(270)"/><ellipse cy="-15" rx="6" ry="11" transform="rotate(315)"/>
+        <circle r="5"/>
+      </g>
+    </symbol>
+    <radialGradient id="glow"><stop offset="0" stop-color="#ffd27a" stop-opacity=".95"/><stop offset=".4" stop-color="#ffb347" stop-opacity=".45"/><stop offset="1" stop-color="#ff9a3c" stop-opacity="0"/></radialGradient>
+    <linearGradient id="river" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4A8FA8"/><stop offset="1" stop-color="#1F5468"/></linearGradient>
+  </defs>
+</svg>
+
+<!-- ───────── living village scene ───────── -->
+<div class="scene" aria-hidden="true">
+  <div class="sky"></div>
+  <div class="stars" id="stars"></div>
+  <div class="sun" id="sun"></div>
+  <div class="moon" id="moon"></div>
+  <div class="clouds" id="clouds"></div>
+
+  <svg class="birds" viewBox="0 0 120 40"><path d="M10 20 q8 -8 14 0 q6 -8 14 0"/><path d="M50 10 q6 -6 11 0 q5 -6 11 0"/><path d="M78 26 q7 -7 12 0 q5 -7 12 0"/></svg>
+
+  <svg class="kite" viewBox="0 0 70 160">
+    <path d="M35 4 L62 34 L35 70 L8 34 Z" fill="#E2553A"/>
+    <path d="M35 4 L35 70 M8 34 L62 34" stroke="#F6EDD3" stroke-width="1.4" stroke-dasharray="3 2.5"/>
+    <path d="M35 4 L62 34 L35 70 L8 34 Z" fill="none" stroke="#EDC04A" stroke-width="1.6" stroke-dasharray="4 3"/>
+    <path d="M35 70 q-10 20 4 36 q12 16 -4 50" fill="none" stroke="#F6EDD3" stroke-width="1" opacity=".7"/>
+  </svg>
+
+  <!-- far: tree line + paddy, built in JS -->
+  <div class="land far" id="far"><svg id="farSvg" viewBox="0 0 1600 260" preserveAspectRatio="xMidYMax slice"></svg></div>
+
+  <!-- left: hut, haystack, tulsi -->
+  <div class="land l-mid" id="lMid">
+    <svg viewBox="0 0 640 440">
+      <path d="M0 372 Q180 336 360 354 T640 380 V440 H0Z" fill="var(--grass)"/>
+      <path d="M0 372 Q180 336 360 354 T640 380" class="st y"/>
+      <ellipse class="sh" cx="235" cy="364" rx="138" ry="11"/>
+      <ellipse class="sh" cx="470" cy="374" rx="50" ry="8"/>
+      <g class="smoke"><path d="M296 186 q-12 -18 2 -34 q14 -16 -2 -32" class="st t" style="stroke:rgba(240,240,240,.85)"/></g>
+      <!-- hut: Bengal do-chala roof -->
+      <rect x="142" y="352" width="186" height="12" rx="3" fill="#8A5634"/>
+      <rect x="152" y="262" width="166" height="92" rx="4" fill="var(--mud)"/>
+      <path d="M152 300 H318" class="st t"/>
+      <use href="#flower" x="164" y="314" width="24" height="24" style="color:#F6EDD3"/>
+      <use href="#flower" x="282" y="314" width="24" height="24" style="color:#F6EDD3"/>
+      <rect x="215" y="290" width="40" height="64" rx="3" fill="#3E2416"/>
+      <path d="M215 290 h40 v64 h-40z" class="st t y"/>
+      <circle class="lamp" cx="235" cy="326" r="34" fill="url(#glow)"/>
+      <circle class="lamp" cx="235" cy="330" r="3.5" fill="#fff1c4"/>
+      <path d="M110 276 Q235 246 360 276 L318 194 Q235 178 152 194 Z" fill="var(--straw)"/>
+      <path d="M152 206 L130 270 M180 196 L168 264 M208 190 L203 258 M236 188 L236 256 M264 190 L270 258 M292 194 L304 264 M318 204 L340 270" class="st t d"/>
+      <path d="M110 276 Q235 246 360 276 L318 194 Q235 178 152 194 Z" class="st"/>
+      <!-- haystack -->
+      <path d="M470 270 V236" stroke="#6b4a2a" stroke-width="3" stroke-linecap="round"/>
+      <path d="M440 374 Q430 302 470 268 Q510 302 500 374Z" fill="#E2B85A"/>
+      <path d="M442 344 Q470 334 498 344 M446 314 Q470 304 494 314 M456 288 Q470 282 484 288" class="st t d"/>
+      <path d="M440 374 Q430 302 470 268 Q510 302 500 374Z" class="st"/>
+      <!-- tulsi mancha -->
+      <g transform="translate(378 330)">
+        <path d="M0 0 q-12 -16 -3 -28 M0 0 q10 -14 3 -26 M0 -4 q-2 -14 0 -22" stroke="#4FA34A" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <rect x="-14" y="0" width="28" height="34" rx="2" fill="#C98B5A"/>
+        <path d="M-14 10 H14 M-14 22 H14" class="st t"/>
+      </g>
+      <!-- winter: khejur rosh pot on haystack pole -->
+      <g class="season s-sheet"><path d="M470 236 v-6" stroke="#6b4a2a" stroke-width="2"/><ellipse cx="470" cy="226" rx="9" ry="8" fill="#9C4A2A"/></g>
+    </svg>
+  </div>
+
+  <div class="land l-near" id="lNear">
+    <svg viewBox="0 0 480 560">
+      <ellipse class="sh" cx="178" cy="526" rx="92" ry="10"/>
+      <!-- banana tree -->
+      <path d="M162 532 Q150 420 168 326 L186 326 Q180 430 194 532Z" fill="#6E8B3D"/>
+      <path d="M170 520 Q162 430 176 336" class="st t"/>
+      <g class="sway" style="transform-origin:176px 330px">
+        <path d="M176 330 Q90 246 14 268 Q96 302 176 342Z" fill="#3E8E3A"/>
+        <path d="M176 334 Q96 270 18 268" class="st t"/>
+        <path d="M176 330 Q250 226 334 236 Q254 290 176 342Z" fill="#4C9C42"/>
+        <path d="M176 334 Q250 246 332 236" class="st t"/>
+      </g>
+      <g class="sway b" style="transform-origin:176px 330px">
+        <path d="M176 330 Q156 214 204 142 Q212 250 184 336Z" fill="#57A84A"/>
+        <path d="M180 332 Q186 230 204 144" class="st t"/>
+        <path d="M176 336 Q118 340 64 404 Q138 362 182 348Z" fill="#2F7A31"/>
+        <path d="M178 340 Q120 356 66 402" class="st t"/>
+      </g>
+      <path d="M184 344 q10 40 2 70" stroke="#5f7a2f" stroke-width="3" fill="none"/>
+      <g fill="#E8C14A"><ellipse cx="180" cy="372" rx="10" ry="6"/><ellipse cx="194" cy="380" rx="10" ry="6"/><ellipse cx="182" cy="388" rx="10" ry="6"/><ellipse cx="196" cy="396" rx="9" ry="5"/></g>
+      <path d="M186 414 q-12 14 0 34 q12 -20 0 -34z" fill="#7A2B4A"/>
+      <!-- kash phool (autumn) + grass -->
+      <g class="season s-shorot s-hemonto">
+        <path d="M330 520 q-6 -70 10 -120 M350 520 q4 -60 28 -104 M310 522 q-14 -60 -8 -96" stroke="#c9b98a" stroke-width="1.6" fill="none"/>
+        <path d="M340 400 q-16 -18 -4 -40 q14 18 4 40z M378 416 q-6 -24 16 -38 q4 22 -16 38z M302 426 q-18 -12 -14 -34 q16 10 14 34z" fill="#F7F2E4"/>
+      </g>
+      <path d="M0 560 V498 Q120 468 262 502 T480 520 V560Z" fill="var(--grass-deep)"/>
+      <path d="M0 498 Q120 468 262 502 T480 520" class="st y"/>
+      <path d="M30 506 l-6 -30 M36 506 l4 -34 M42 506 l12 -26 M110 492 l-8 -28 M118 492 l6 -32 M250 506 l-10 -26 M258 506 l2 -30 M266 506 l12 -24 M410 516 l-6 -28 M418 516 l8 -30" stroke="#5DAA4E" stroke-width="2.4" stroke-linecap="round"/>
+      <use href="#flower" x="70" y="514" width="34" height="34" style="color:#E2553A"/>
+      <use href="#flower" x="330" y="522" width="28" height="28" style="color:#EDC04A"/>
+    </svg>
+  </div>
+
+  <!-- right: river, nouka, shapla -->
+  <div class="land r-mid" id="rMid">
+    <svg viewBox="0 0 660 440">
+      <path d="M260 338 Q420 318 660 326 V342 Q440 336 260 346Z" fill="#2A6131"/>
+      <path d="M0 362 Q200 340 380 348 T660 338 V440 H0Z" fill="url(#river)"/>
+      <path d="M40 384 h60 M140 400 h80 M300 392 h50 M420 410 h90 M560 380 h60 M90 424 h70 M480 430 h70" class="st t" style="stroke:rgba(230,245,255,.55)"/>
+      <!-- reflection -->
+      <g opacity=".22" transform="translate(0 712) scale(1 -1)"><path d="M180 352 Q300 380 432 352 Q422 340 444 320 Q400 344 302 346 Q212 346 166 324 Q186 340 180 352Z" fill="#000"/></g>
+      <g class="bob">
+        <!-- boatman with lagi -->
+        <path d="M422 238 L370 410" stroke="#7B5A36" stroke-width="3.2" stroke-linecap="round"/>
+        <circle cx="402" cy="268" r="8" fill="#5A3A26"/>
+        <path d="M393 262 q9 -9 18 0" stroke="#F6EDD3" stroke-width="3" fill="none"/>
+        <path d="M396 278 q6 -2 12 0 l4 26 h-20z" fill="#F6EDD3"/>
+        <path d="M392 304 h24 l-2 34 h-20z" fill="#2E5E9E"/>
+        <path d="M392 314 h24 M392 324 h24 M400 304 v34 M408 304 v34" stroke="#9CC1EA" stroke-width="1" stroke-dasharray="2 2"/>
+        <path d="M410 284 l14 -30" stroke="#5A3A26" stroke-width="4" stroke-linecap="round"/>
+        <!-- chhoi -->
+        <path d="M246 346 Q248 296 300 292 Q352 296 354 346Z" fill="#B88A4A"/>
+        <path d="M262 346 Q266 306 300 302 Q334 306 338 346 M280 346 Q284 318 300 314 Q316 318 320 346" class="st t d"/>
+        <path d="M246 346 Q248 296 300 292 Q352 296 354 346Z" class="st"/>
+        <!-- hull -->
+        <path d="M180 352 Q300 380 432 352 Q422 340 444 320 Q400 344 302 346 Q212 346 166 324 Q186 340 180 352Z" fill="#5B3A22"/>
+        <path d="M184 350 Q300 372 428 350" class="st r"/>
+        <path d="M176 336 Q300 360 434 334" class="st t y"/>
+        <use href="#flower" x="186" y="330" width="16" height="16" style="color:#EDC04A"/>
+        <use href="#flower" x="410" y="328" width="16" height="16" style="color:#EDC04A"/>
+      </g>
+      <!-- shapla -->
+      <g transform="translate(110 392)">
+        <ellipse cx="0" cy="6" rx="24" ry="6" fill="#3E8E3A"/>
+        <path d="M0 4 l-8 -14 l8 4 l8 -4 z M0 4 l-14 -6 l6 -6 z M0 4 l14 -6 l-6 -6 z" fill="#F29BB5"/>
+        <path d="M0 4 l-8 -14 l8 4 l8 -4 z" class="st t"/>
+      </g>
+      <g transform="translate(560 410) scale(.8)">
+        <ellipse cx="0" cy="6" rx="24" ry="6" fill="#3E8E3A"/>
+        <path d="M0 4 l-8 -14 l8 4 l8 -4 z M0 4 l-14 -6 l6 -6 z M0 4 l14 -6 l-6 -6 z" fill="#F7F2E4"/>
+      </g>
+    </svg>
+  </div>
+
+  <div class="land r-near" id="rNear">
+    <svg viewBox="0 0 480 600">
+      <ellipse class="sh" cx="334" cy="578" rx="74" ry="9"/>
+      <!-- coconut palm -->
+      <path d="M326 582 Q300 400 232 240 L246 234 Q320 400 346 582Z" fill="#7A5A3A"/>
+      <path d="M318 540 h18 M308 480 h18 M294 420 h18 M276 360 h16 M258 300 h16" class="st t d"/>
+      <g class="sway" style="transform-origin:238px 236px">
+        <g fill="none" stroke-linecap="round">
+          <path d="M238 236 Q170 196 96 246" stroke="#2F7A31" stroke-width="26" stroke-dasharray="2.5 3.5"/>
+          <path d="M238 236 Q300 186 382 226" stroke="#3E8E3A" stroke-width="26" stroke-dasharray="2.5 3.5"/>
+          <path d="M238 236 Q206 150 140 126" stroke="#3E8E3A" stroke-width="24" stroke-dasharray="2.5 3.5"/>
+          <path d="M238 236 Q282 150 350 140" stroke="#2F7A31" stroke-width="24" stroke-dasharray="2.5 3.5"/>
+          <path d="M238 236 Q240 160 252 104" stroke="#4C9C42" stroke-width="20" stroke-dasharray="2.5 3.5"/>
+          <path d="M238 236 Q190 250 150 320" stroke="#2F7A31" stroke-width="20" stroke-dasharray="2.5 3.5"/>
+          <path d="M238 236 Q290 250 330 316" stroke="#3E8E3A" stroke-width="20" stroke-dasharray="2.5 3.5"/>
+          <path d="M238 236 Q170 196 96 246 M238 236 Q300 186 382 226 M238 236 Q206 150 140 126 M238 236 Q282 150 350 140 M238 236 Q240 160 252 104 M238 236 Q190 250 150 320 M238 236 Q290 250 330 316" stroke="#1E4F25" stroke-width="2.2"/>
+        </g>
+        <g fill="#6B8E23"><circle cx="230" cy="250" r="9"/><circle cx="246" cy="252" r="9"/><circle cx="238" cy="262" r="9"/></g>
+      </g>
+      <path d="M0 600 V528 Q140 500 300 532 T480 520 V600Z" fill="var(--grass-deep)"/>
+      <path d="M0 528 Q140 500 300 532 T480 520" class="st y"/>
+      <path d="M60 530 l-6 -28 M68 530 l4 -32 M76 530 l12 -24 M200 524 l-8 -26 M208 524 l4 -30 M420 524 l-6 -30 M428 524 l8 -26" stroke="#5DAA4E" stroke-width="2.4" stroke-linecap="round"/>
+      <use href="#flower" x="120" y="540" width="34" height="34" style="color:#EDC04A"/>
+      <use href="#flower" x="400" y="548" width="26" height="26" style="color:#E2553A"/>
+      <!-- monsoon kodom flowers -->
+      <g class="season s-borsha"><circle cx="150" cy="128" r="9" fill="#F5C842"/><circle cx="350" cy="148" r="8" fill="#F5C842"/></g>
+    </svg>
+  </div>
+
+  <div class="fog" id="fog"><i></i><i></i><i></i></div>
+  <canvas id="fx"></canvas>
+  <div class="flash" id="flash"></div>
+</div>
+
+<!-- ───────── content ───────── -->
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="p-shop" viewBox="0 0 32 32"><path d="M4 12 L6 5 H26 L28 12"/><path d="M4 12 q3 4 6 0 q3 4 6 0 q3 4 6 0 q3 4 6 0"/><path d="M6 15 V27 H26 V15"/><path d="M13 27 V19 H19 V27"/></symbol>
+  <symbol id="p-tiles" viewBox="0 0 32 32"><rect x="5" y="5" width="22" height="22" rx="2"/><path d="M16 5 V27 M5 16 H27"/><path d="M8 8 l5 5 M19 19 l5 5"/></symbol>
+  <symbol id="p-wholesale" viewBox="0 0 32 32"><path d="M3 22 V9 H19 V22"/><path d="M19 13 H25 L29 18 V22 H19"/><circle cx="9" cy="24" r="2.5"/><circle cx="24" cy="24" r="2.5"/></symbol>
+  <symbol id="p-cart" viewBox="0 0 32 32"><path d="M3 6 H7 L10 20 H25 L28 10 H8.5"/><circle cx="12" cy="25" r="2"/><circle cx="23" cy="25" r="2"/></symbol>
+  <symbol id="p-code" viewBox="0 0 32 32"><rect x="3" y="6" width="26" height="18" rx="2"/><path d="M12 12 L9 15 L12 18 M20 12 L23 15 L20 18 M17 11 L15 19"/><path d="M11 28 H21"/></symbol>
+  <symbol id="p-ledger" viewBox="0 0 32 32"><path d="M16 8 C12 5 7 5 4 6 V25 C7 24 12 24 16 27 C20 24 25 24 28 25 V6 C25 5 20 5 16 8 Z"/><path d="M16 8 V27"/><path d="M7 11 H12 M7 15 H12 M7 19 H11 M20 11 H25 M20 15 H25"/></symbol>
+  <symbol id="p-taka" viewBox="0 0 32 32"><circle cx="16" cy="16" r="12"/><path d="M11 10 q2 -1 3 1 V20 q0 3 3 3 q4 0 4 -5 M11 14 H20"/></symbol>
+  <symbol id="p-trowel" viewBox="0 0 32 32"><path d="M5 27 L15 17"/><path d="M13 13 L19 19 L28 10 L22 4 Z"/><path d="M4 28 l2 -2"/></symbol>
+  <symbol id="p-handi" viewBox="0 0 32 32"><path d="M6 15 H26 q0 11 -10 11 q-10 0 -10 -11 Z"/><path d="M4 15 H28 M11 15 q0 -3 5 -3 q5 0 5 3"/><path d="M12 9 q-2 -2 0 -4 M16 9 q-2 -2 0 -4 M20 9 q-2 -2 0 -4"/></symbol>
+  <symbol id="p-people" viewBox="0 0 32 32"><circle cx="16" cy="10" r="4"/><circle cx="7" cy="13" r="3"/><circle cx="25" cy="13" r="3"/><path d="M9 27 q0 -9 7 -9 q7 0 7 9 M2 25 q0 -6 5 -6 q2 0 3 1 M30 25 q0 -6 -5 -6 q-2 0 -3 1"/></symbol>
+  <symbol id="p-school" viewBox="0 0 32 32"><path d="M2 12 L16 5 L30 12 L16 19 Z"/><path d="M8 15 V22 q8 5 16 0 V15"/><path d="M28 13 V21"/></symbol>
+  <symbol id="p-server" viewBox="0 0 32 32"><rect x="5" y="5" width="22" height="9" rx="2"/><rect x="5" y="18" width="22" height="9" rx="2"/><path d="M10 9.5 h.01 M10 22.5 h.01 M15 9.5 H22 M15 22.5 H22"/></symbol>
+  <symbol id="p-sync" viewBox="0 0 32 32"><path d="M6 12 H24 L20 8 M26 20 H8 L12 24"/></symbol>
+  <symbol id="p-admin" viewBox="0 0 32 32"><rect x="3" y="5" width="26" height="22" rx="2"/><path d="M10 5 V27 M10 11 H29"/><path d="M14 16 H19 V22 H14 Z M22 16 H26 M22 19 H26 M22 22 H25"/></symbol>
+  <symbol id="p-handshake" viewBox="0 0 32 32"><path d="M2 12 L8 9 L14 11 L18 9 L24 9 L30 12"/><path d="M8 9 V20 L13 25 q2 1 3 -1 q2 1 3 -1 q2 1 3 -2 q2 0 2 -2 L24 9"/><path d="M14 11 L11 15 q1 2 3 1 L18 13"/></symbol>
+  <symbol id="p-steps" viewBox="0 0 32 32"><path d="M9 25 q-3 0 -3 -4 q0 -4 3 -4 q3 0 3 4 q0 4 -3 4 Z M22 15 q-3 0 -3 -4 q0 -4 3 -4 q3 0 3 4 q0 4 -3 4 Z"/><path d="M7 28 H11 M20 18 H24"/></symbol>
+  <symbol id="p-bricks" viewBox="0 0 32 32"><path d="M3 9 H29 V27 H3 Z M3 15 H29 M3 21 H29 M11 9 V15 M21 9 V15 M7 15 V21 M16 15 V21 M25 15 V21 M11 21 V27 M21 21 V27"/><path d="M8 5 H24" stroke-dasharray="2 3"/></symbol>
+  <symbol id="p-mail" viewBox="0 0 32 32"><rect x="4" y="7" width="24" height="18" rx="2"/><path d="M4 9 L16 18 L28 9"/></symbol>
+  <symbol id="p-phone" viewBox="0 0 32 32"><path d="M9 4 H13 L15 10 L12 12 q2 5 8 8 L22 17 L28 19 V23 q0 4 -4 4 C14 27 5 18 5 8 q0 -4 4 -4 Z"/></symbol>
+  <symbol id="p-pin" viewBox="0 0 32 32"><path d="M16 29 C9 20 7 16 7 12 a9 9 0 0 1 18 0 c0 4 -2 8 -9 17 Z"/><circle cx="16" cy="12" r="3"/></symbol>
+</svg>
+
+<div class="page">
+  <header class="hero">
+    <div class="panel">
+      <p class="status" lang="bn"><span class="dot"></span><span id="statusText">শরীয়তপুর</span></p>
+      <h1 class="vh">Shamim Reza</h1>
+      <svg class="name" viewBox="0 0 560 210" aria-hidden="true" focusable="false">
+        <defs>
+        </defs>
+        <text class="en" x="280" y="92" font-size="84">Shamim Reza</text>
+        <text class="bn-name" x="280" y="152" font-size="46">শামীম রেজা</text>
+        <use href="#flower" x="38" y="160" width="40" height="40" style="color:#E2553A"/>
+        <use href="#flower" x="482" y="160" width="40" height="40" style="color:#EDC04A"/>
+        <path d="M100 182 H460" fill="none" stroke="#F6EDD3" stroke-width="1.6" stroke-dasharray="6 5" stroke-linecap="round"/>
+        <g id="nameSew" aria-hidden="true"></g>
+        <g id="needle" opacity="0">
+          <path id="thread" fill="none" stroke="#E2553A" stroke-width="1.7" stroke-linecap="round"/>
+          <g id="needleBody">
+            <path id="ndShadow" d="M0 0 H50" stroke="#000" stroke-opacity=".28" stroke-width="3" stroke-linecap="round"/>
+            <path id="ndOut" d="M0 0 H50 L53 0" stroke="#4f565e" stroke-width="3.2" stroke-linecap="round"/>
+            <path id="ndIn" d="M.8 0 H51" stroke="#eef2f5" stroke-width="1.6" stroke-linecap="round"/>
+            <ellipse id="ndEye" cx="4" cy="0" rx="2.4" ry=".7" fill="#1b2530"/>
+          </g>
+        </g>
+      </svg>
+      <p class="tagline">Business software from twenty years behind the shop counter.</p>
+      <p class="tagline-bn" lang="bn">দোকানের কাউন্টার থেকে ব্যবসার সফটওয়্যার।</p>
+      <div class="ctas">
+        <a class="btn solid" href="#built">See my work</a>
+        <a class="btn wa" href="https://wa.me/8801970598449" target="_blank" rel="noopener"><span class="bi" style="--i:url(icons/whatsapp.svg)"></span>WhatsApp</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/shamimsk/" target="_blank" rel="noopener"><span class="bi" style="--i:url(icons/linkedin.svg)"></span>LinkedIn</a>
+      </div>
+      <ul class="stack" aria-label="Main tools">
+        <li title="Laravel"><span class="bi" style="--i:url(icons/laravel.svg)"></span><span class="vh">Laravel</span></li>
+        <li title="AdminLTE"><svg class="pict" style="width:26px;height:26px"><use href="#p-admin"/></svg><span class="vh">AdminLTE</span></li>
+        <li title="MySQL"><span class="bi" style="--i:url(icons/mysql.svg)"></span><span class="vh">MySQL</span></li>
+        <li title="Cloudflare"><span class="bi" style="--i:url(icons/cloudflare.svg)"></span><span class="vh">Cloudflare</span></li>
+        <li title="Claude"><span class="bi" style="--i:url(icons/claude.svg)"></span><span class="vh">Claude</span></li>
+      </ul>
+      <p class="scroll-cue" lang="bn">নিচে নামুন, গ্রামটা ঘুরে দেখুন</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="panel" aria-labelledby="h-story">
+      <div class="eyebrow"><h2 class="stitch-h" id="h-story">My story</h2><p class="bn" lang="bn">আমার গল্প</p></div>
+      <div class="story">
+        <div class="photo"><img src="photo.jpg" alt="Shamim Reza, software developer and trader from Shariatpur" width="150" height="150"></div>
+        <p>Twenty years behind the counter taught me how traders keep their books: on paper, in memory and on credit. I build software that works the same way.</p>
+      </div>
+      <ol class="timeline">
+        <li><span class="node kantha k-madder"><svg class="pict"><use href="#p-shop"/></svg></span><b>Boyhood</b><span>Father's shop</span></li>
+        <li><span class="node kantha k-indigo"><svg class="pict"><use href="#p-tiles"/></svg></span><b>2007</b><span>Rahaman Mosaic &amp; Sanitary</span></li>
+        <li><span class="node kantha k-leaf"><svg class="pict"><use href="#p-wholesale"/></svg></span><b>2019</b><span>Rahaman Tiles &amp; Sanitary</span></li>
+        <li><span class="node kantha k-plum"><svg class="pict"><use href="#p-cart"/></svg></span><b>2025</b><span>Shwapno, Palong</span></li>
+        <li><span class="node kantha k-teal"><svg class="pict"><use href="#p-code"/></svg></span><b>Now</b><span>Software for traders</span></li>
+      </ol>
+    </section>
+
+    <section class="panel" id="built" aria-labelledby="h-built">
+      <div class="eyebrow"><h2 class="stitch-h" id="h-built">What I have built</h2><p class="bn" lang="bn">যা বানিয়েছি</p></div>
+      <div class="cards">
+        <article class="card kantha k-indigo">
+          <svg class="pict" aria-hidden="true"><use href="#p-ledger"/></svg>
+          <h3>KarbarX <span lang="bn">কারবার</span></h3>
+          <p>ERP for small shops.</p>
+          <a href="https://karbarx.com" target="_blank" rel="noopener">karbarx.com</a>
+        </article>
+        <article class="card kantha k-turmeric">
+          <svg class="pict" aria-hidden="true"><use href="#p-bricks"/></svg>
+          <h3>NirmanX <span lang="bn">নির্মাণ</span></h3>
+          <p>B2B building-materials market for shopkeepers.</p>
+        </article>
+        <article class="card kantha k-plum">
+          <svg class="pict" aria-hidden="true"><use href="#p-taka"/></svg>
+          <h3>PawnaX <span lang="bn">পাওনা</span></h3>
+          <p>Digital baaki khata with SMS reminders.</p>
+        </article>
+        <article class="card kantha k-madder">
+          <svg class="pict" aria-hidden="true"><use href="#p-trowel"/></svg>
+          <h3>KarigorX <span lang="bn">কারিগর</span></h3>
+          <p>Hire and pay trusted mistris.</p>
+        </article>
+        <article class="card kantha k-leaf">
+          <svg class="pict" aria-hidden="true"><use href="#p-handi"/></svg>
+          <h3>KhabarX <span lang="bn">খাবার</span></h3>
+          <p>Home-cooked meal subscriptions.</p>
+        </article>
+        <article class="card kantha k-teal">
+          <svg class="pict" aria-hidden="true"><use href="#p-people"/></svg>
+          <h3>Srijonshil <span lang="bn">সৃজনশীল</span></h3>
+          <p>Management for small NGOs.</p>
+          <a href="https://srijonshil.karbarx.com" target="_blank" rel="noopener">srijonshil.karbarx.com</a>
+        </article>
+        <article class="card kantha k-indigo">
+          <svg class="pict" aria-hidden="true"><use href="#p-school"/></svg>
+          <h3>School LMS</h3>
+          <p>School management and learning.</p>
+          <span class="note">Ready to launch</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="h-ship">
+      <div class="eyebrow"><h2 class="stitch-h" id="h-ship">How I ship</h2><p class="bn" lang="bn">সার্ভার ও ডিপ্লয়</p></div>
+      <ol class="flow">
+        <li><span class="tile kantha k-plum"><span class="bi" style="--i:url(icons/claude.svg)"></span></span><b>Claude</b><span>Pair coding</span></li>
+        <li><span class="tile kantha k-madder"><span class="bi" style="--i:url(icons/laravel.svg)"></span><svg class="pict" style="width:24px;height:24px"><use href="#p-admin"/></svg></span><b>Laravel</b><span>Blade + AdminLTE</span></li>
+        <li><span class="tile kantha k-indigo"><span class="bi" style="--i:url(icons/git.svg)"></span></span><b>Git</b><span>Every change</span></li>
+        <li><span class="tile kantha k-turmeric"><span class="bi" style="--i:url(icons/cloudflare.svg)"></span></span><b>Cloudflare</b><span>DNS, SSL, cache</span></li>
+        <li><span class="tile kantha k-teal"><span class="repl"><svg class="pict"><use href="#p-server"/></svg><svg class="pict" style="width:16px;height:16px"><use href="#p-sync"/></svg><svg class="pict"><use href="#p-server"/></svg></span></span><b>2 VPS</b><span>MySQL replica</span></li>
+      </ol>
+    </section>
+
+    <section class="panel" aria-labelledby="h-work">
+      <div class="eyebrow"><h2 class="stitch-h" id="h-work">How I work</h2><p class="bn" lang="bn">কাজের ধরন</p></div>
+      <ul class="trio">
+        <li class="kantha k-madder"><svg class="pict" aria-hidden="true"><use href="#p-shop"/></svg><b>Shop floor first</b></li>
+        <li class="kantha k-indigo"><svg class="pict" aria-hidden="true"><use href="#p-handshake"/></svg><b>Built for real traders</b></li>
+        <li class="kantha k-leaf"><svg class="pict" aria-hidden="true"><use href="#p-steps"/></svg><b>One small change at a time</b></li>
+      </ul>
+    </section>
+
+    <section class="panel" aria-labelledby="h-skills">
+      <div class="eyebrow"><h2 class="stitch-h" id="h-skills">Tools</h2><p class="bn" lang="bn">দক্ষতা</p></div>
+      <ul class="tools">
+        <li class="kantha k-madder"><span class="bi" style="--i:url(icons/laravel.svg)"></span>Laravel</li>
+        <li class="kantha k-plum"><span class="blade" aria-hidden="true">{{ }}</span>Blade</li>
+        <li class="kantha k-indigo"><svg class="pict" aria-hidden="true"><use href="#p-admin"/></svg>AdminLTE</li>
+        <li class="kantha k-teal"><span class="bi" style="--i:url(icons/bootstrap.svg)"></span>Bootstrap</li>
+        <li class="kantha k-leaf"><span class="bi" style="--i:url(icons/mysql.svg)"></span>MySQL</li>
+        <li class="kantha k-turmeric"><span class="bi" style="--i:url(icons/git.svg)"></span>Git</li>
+        <li class="kantha k-indigo"><span class="bi" style="--i:url(icons/github.svg)"></span>GitHub</li>
+        <li class="kantha k-madder"><span class="bi" style="--i:url(icons/ubuntu.svg)"></span>Ubuntu</li>
+        <li class="kantha k-leaf"><span class="bi" style="--i:url(icons/nginx.svg)"></span>Nginx</li>
+        <li class="kantha k-plum"><span class="bi" style="--i:url(icons/redis.svg)"></span>Redis</li>
+        <li class="kantha k-turmeric"><span class="bi" style="--i:url(icons/cloudflare.svg)"></span>Cloudflare</li>
+        <li class="kantha k-teal"><span class="bi" style="--i:url(icons/claude.svg)"></span>Claude</li>
+        <li class="kantha k-madder"><svg class="pict" aria-hidden="true"><use href="#p-shop"/></svg>Shop operations</li>
+        <li class="kantha k-indigo"><svg class="pict" aria-hidden="true"><use href="#p-handshake"/></svg>Suppliers &amp; clients</li>
+      </ul>
+    </section>
+
+    <section class="panel" aria-labelledby="h-contact">
+      <div class="eyebrow"><h2 class="stitch-h" id="h-contact">Contact</h2><p class="bn" lang="bn">যোগাযোগ</p></div>
+      <div class="contact">
+        <div class="ctas-l">
+          <a class="btn wa" href="https://wa.me/8801970598449" target="_blank" rel="noopener"><span class="bi" style="--i:url(icons/whatsapp.svg)"></span>Chat on WhatsApp</a>
+          <a class="btn ghost" href="mailto:karbarxtechnologies@gmail.com"><svg class="pict" aria-hidden="true"><use href="#p-mail"/></svg>karbarxtechnologies@gmail.com</a>
+          <a class="btn ghost" href="tel:+8801970598449"><svg class="pict" aria-hidden="true"><use href="#p-phone"/></svg>+880 1970-598449</a>
+          <a class="btn ghost" href="https://www.linkedin.com/in/shamimsk/" target="_blank" rel="noopener"><span class="bi" style="--i:url(icons/linkedin.svg)"></span>LinkedIn</a>
+        </div>
+        <p><svg class="pict" aria-hidden="true"><use href="#p-pin"/></svg>Shariatpur, Bangladesh</p>
+      </div>
+    </section>
+
+    <footer>
+      <svg viewBox="0 0 44 40" aria-hidden="true"><path d="M22 37 C 6 27, 1 17, 6 10 C 11 3, 20 5, 22 12 C 24 5, 33 3, 38 10 C 43 17, 38 27, 22 37Z" fill="none" stroke="#F6EDD3" stroke-width="1.6" stroke-dasharray="3.5 3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Stitched with care, Shariatpur
+    </footer>
+  </main>
+</div>
+
+<div class="sky-ctl" role="group" aria-label="Sky controls">
+  <output id="skyLabel" aria-live="polite"></output>
+  <input type="range" id="timeRange" min="0" max="1439" step="1" aria-label="Time of day">
+  <button type="button" id="liveBtn" aria-pressed="true">লাইভ</button>
+  <button type="button" id="wxBtn" aria-label="Change weather">আবহাওয়া ↻</button>
+</div>
+
+<script src="vendor/opentype.min.js"></script>
+<script>
+(function () {
+  'use strict';
+  var root = document.documentElement, body = document.body;
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var $ = function (id) { return document.getElementById(id); };
+  var NS = 'http://www.w3.org/2000/svg';
+  var bnNum = function (s) { return String(s).replace(/\d/g, function (d) { return '০১২৩৪৫৬৭৮৯'[d]; }); };
+
+  /* ── stitched section headings ── */
+  document.querySelectorAll('.stitch-h').forEach(function (h) {
+    var t = h.textContent.trim();
+    var svg = document.createElementNS(NS, 'svg');
+    svg.setAttribute('viewBox', '0 0 440 64');
+    svg.setAttribute('aria-hidden', 'true');
+    svg.setAttribute('class', 'stitch-svg');
+    var tx = document.createElementNS(NS, 'text');
+    tx.setAttribute('x', '4'); tx.setAttribute('y', '46'); tx.textContent = t;
+    svg.appendChild(tx);
+    var label = document.createElement('span');
+    label.className = 'vh';
+    label.textContent = t;
+    h.textContent = '';
+    h.appendChild(label);
+    h.appendChild(svg);
+  });
+
+
+
+  /* ── a needle slowly stitches the outline of the name; the letters stay readable throughout ── */
+  (function () {
+    var host = $('nameSew'), needle = $('needle');
+    if (!host || !window.opentype) return;
+    var svg = host.ownerSVGElement, body = $('needleBody'), thread = $('thread');
+    var NL = 53; // needle length, eye at 0, tip at NL (needle-local x axis)
+    opentype.load('vendor/Kalam-Bold.ttf', function (err, font) {
+      if (err) return;
+      var size = 84, w = font.getAdvanceWidth('Shamim Reza', size);
+      var d = font.getPath('Shamim Reza', 280 - w / 2, 92, size).toPathData(2);
+      var fill = document.createElementNS(NS, 'path');
+      fill.setAttribute('class', 'fill'); fill.setAttribute('d', d);
+      host.appendChild(fill);
+      // one seam per contour; a running stitch: visible on top from a to b, under the cloth for the gap
+      var seams = d.split(/(?=M)/).filter(Boolean).map(function (sub) {
+        var el = document.createElementNS(NS, 'path');
+        el.setAttribute('class', 'seam'); el.setAttribute('d', sub);
+        host.appendChild(el);
+        var len = el.getTotalLength(), st = [], at = 0;
+        while (at < len - 3) {
+          var sl = Math.min(6 + Math.random() * 2.4, len - at), gap = Math.min(4 + Math.random() * 1.6, Math.max(0, len - at - sl));
+          st.push({ a: at, b: at + sl, gap: gap, j: .85 + Math.random() * .3 });
+          at += sl + gap;
+        }
+        return { el: el, len: len, st: st };
+      });
+      svg.classList.add('sewn');
+      function show(seam, count) {
+        var arr = [];
+        for (var i = 0; i < count; i++) arr.push((seam.st[i].b - seam.st[i].a).toFixed(2), seam.st[i].gap.toFixed(2));
+        arr.push(0, seam.len + 10);
+        seam.el.setAttribute('stroke-dasharray', arr.join(' '));
+      }
+      if (reduce) { seams.forEach(function (s) { show(s, s.st.length); }); return; }
+      seams.forEach(function (s) { show(s, 0); });
+      needle.setAttribute('opacity', '1');
+
+      var out = $('ndOut'), inn = $('ndIn'), eyeEl = $('ndEye'), shadow = $('ndShadow');
+      function P(seam, l) { var q = seam.el.getPointAtLength(Math.max(0, Math.min(seam.len, l))); return { x: q.x, y: q.y }; }
+      function lerp(a, b, t) { return a + (b - a) * t; }
+      function ease(t) { return t * t * (3 - 2 * t); }
+      // pose: eye position, needle angle, hidden span along the needle (under the cloth), height above the cloth
+      function draw(pose, anchor, taut) {
+        body.setAttribute('transform', 'translate(' + pose.x.toFixed(1) + ' ' + pose.y.toFixed(1) + ') rotate(' + (pose.ang * 180 / Math.PI).toFixed(1) + ')');
+        var dash = pose.h0 != null && pose.h1 > pose.h0 ? pose.h0.toFixed(1) + ' ' + (pose.h1 - pose.h0).toFixed(1) + ' 99' : 'none';
+        out.setAttribute('stroke-dasharray', dash); inn.setAttribute('stroke-dasharray', dash); shadow.setAttribute('stroke-dasharray', dash);
+        eyeEl.style.opacity = pose.h0 != null && pose.h0 <= 5 && pose.h1 >= 3 ? 0 : 1;
+        var lift = pose.lift || 0;
+        shadow.setAttribute('transform', 'translate(' + (1 + lift * .25).toFixed(1) + ' ' + (2 + lift * .35).toFixed(1) + ')');
+        shadow.setAttribute('stroke-opacity', (.3 - Math.min(.22, lift * .006)).toFixed(2));
+        if (!anchor) { thread.setAttribute('d', ''); return; }
+        var sag = 20 * (1 - taut);
+        thread.setAttribute('d', 'M' + pose.x.toFixed(1) + ' ' + pose.y.toFixed(1) + ' Q' + ((pose.x + anchor.x) / 2).toFixed(1) + ' ' + (Math.max(pose.y, anchor.y) + sag).toFixed(1) + ' ' + anchor.x.toFixed(1) + ' ' + anchor.y.toFixed(1));
+      }
+      function mix(p, q, t) { return { x: lerp(p.x, q.x, t), y: lerp(p.y, q.y, t), ang: lerp(p.ang, q.ang, t), lift: lerp(p.lift || 0, q.lift || 0, t) }; }
+
+      var first = P(seams[0], 0);
+      var rest = { x: first.x - 30, y: first.y - 60, ang: -.6, lift: 40 }; // needle starts held above the cloth
+      var idx = 0, k = 0, t0 = performance.now(), plan = null;
+      function makePlan(seam, st) {
+        var E = P(seam, st.b), X = P(seam, st.b + st.gap), ux = X.x - E.x, uy = X.y - E.y, chord = Math.hypot(ux, uy);
+        if (chord < .5) { var E2 = P(seam, st.b + .8); ux = E2.x - E.x; uy = E2.y - E.y; chord = 0; }
+        var n = Math.hypot(ux, uy) || 1; ux /= n; uy /= n;
+        var ang = Math.atan2(uy, ux);
+        var ready = { x: E.x - ux * NL, y: E.y - uy * NL - 3, ang: ang, lift: 3 };
+        var lifted = { x: X.x + ux * 22 - 8, y: X.y + uy * 22 - 42, ang: ang - .7, lift: 42 };
+        var dist = Math.hypot(ready.x - rest.x, ready.y - rest.y);
+        var T = [(.32 + Math.min(.7, dist / 120)) * st.j, .5 * st.j, .38 * st.j, .5 * st.j]; // approach, weave, pull through, lift
+        return { E: E, X: X, ux: ux, uy: uy, ang: ang, chord: chord, ready: ready, lifted: lifted, A: P(seam, st.a), T: T, total: T[0] + T[1] + T[2] + T[3] };
+      }
+      function frame() {
+        var seam = seams[idx], st = seam.st[k];
+        if (!plan) plan = makePlan(seam, st);
+        var t = (performance.now() - t0) / 1000, T = plan.T, pose, q;
+        if (t < T[0]) { // bring the needle down, flat and pointing along the seam
+          q = ease(t / T[0]);
+          pose = mix(rest, plan.ready, q);
+          draw(pose, plan.A, .15 + .6 * q);
+          if (q > .85) show(seam, k + 1); // thread lies on top from a to b as the needle goes in
+        } else if (t < T[0] + T[1] + T[2]) { // tip goes in at b, slides under the cloth, comes out at the next point, then the whole needle is pulled through
+          q = (t - T[0]) / (T[1] + T[2]);
+          var s = q * (plan.chord + NL + 8), tipx = plan.E.x + plan.ux * s, tipy = plan.E.y + plan.uy * s;
+          pose = { x: tipx - plan.ux * NL, y: tipy - plan.uy * NL, ang: plan.ang, lift: 0 };
+          var entry = NL - s; // where the entry point sits along the needle
+          pose.h0 = Math.max(0, entry); pose.h1 = Math.min(NL + 2, entry + plan.chord);
+          if (pose.h1 <= pose.h0) { pose.h0 = null; }
+          var eyeOut = entry + plan.chord < 0; // eye has come out at the exit point
+          draw(pose, eyeOut ? plan.X : (entry > 0 ? plan.E : null), eyeOut ? .3 : .4);
+          show(seam, k + 1);
+        } else if (t < plan.total) { // pull the thread up and away until it is tight
+          q = ease((t - T[0] - T[1] - T[2]) / T[3]);
+          var from = { x: plan.X.x + plan.ux * 8 - plan.ux * NL, y: plan.X.y + plan.uy * 8 - plan.uy * NL, ang: plan.ang, lift: 0 };
+          from.x = plan.X.x + plan.ux * 8; from.y = plan.X.y + plan.uy * 8; // eye just past the exit
+          pose = mix(from, plan.lifted, q);
+          draw(pose, plan.X, .3 + .7 * q);
+        } else {
+          rest = plan.lifted; plan = null; t0 = performance.now();
+          if (++k >= seam.st.length) {
+            k = 0;
+            if (++idx >= seams.length) {
+              draw(rest, null, 1);
+              needle.style.transform = 'translate(40px,-50px)';
+              needle.style.opacity = '0';
+              return;
+            }
+          }
+        }
+        requestAnimationFrame(frame);
+      }
+      draw(rest, null, 1);
+      requestAnimationFrame(frame);
+    });
+  })();
+
+  /* ── kantha cloth textures (running stitch rows, lotus medallion, small buti) ── */
+  (function () {
+    function url(svg) { return 'url("data:image/svg+xml,' + encodeURIComponent(svg) + '")'; }
+    var rows = '<svg xmlns="http://www.w3.org/2000/svg" width="44" height="12"><path d="M0 6 q11 -3 22 0 t22 0" fill="none" stroke="#F6EDD3" stroke-opacity=".12" stroke-width="1.3" stroke-dasharray="3 3" stroke-linecap="round"/></svg>';
+    var petals = function (n, cy, rx, ry, col, dash) {
+      var g = '';
+      for (var i = 0; i < n; i++) g += '<ellipse cy="' + cy + '" rx="' + rx + '" ry="' + ry + '" transform="rotate(' + (360 / n * i) + ')" fill="none" stroke="' + col + '" stroke-width="2" stroke-dasharray="' + dash + '" stroke-linecap="round"/>';
+      return g;
+    };
+    var lotus = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="-75 -75 150 150"><g opacity=".32">' +
+      '<circle r="70" fill="none" stroke="#EDC04A" stroke-width="2" stroke-dasharray="1 5" stroke-linecap="round"/>' +
+      petals(16, -50, 7, 16, '#F6EDD3', '4 3') + petals(8, -30, 9, 16, '#E2553A', '3 3') +
+      '<circle r="14" fill="none" stroke="#EDC04A" stroke-width="2" stroke-dasharray="3 2.5"/><circle r="5" fill="#EDC04A"/></g></svg>';
+    var buti = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="-15 -15 30 30"><g opacity=".7">' + petals(6, -7, 3.5, 6, '#F6EDD3', '2 2') + '<circle r="2.5" fill="#E2553A"/></g></svg>';
+    root.style.setProperty('--k-rows', url(rows));
+    root.style.setProperty('--k-rows-soft', url(rows.replace('stroke-opacity=".12"', 'stroke-opacity=".05"')));
+    root.style.setProperty('--k-lotus', url(lotus));
+    root.style.setProperty('--k-buti', url(buti));
+  })();
+
+
+  /* ── panels: every panel is its own random nakshi kantha ── */
+  (function () {
+    var CLOTH = ['30,42,85', '94,31,26', '23,63,37', '61,27,55', '18,60,64', '74,52,16', '52,30,22'];
+    var THREAD = ['#F6EDD3', '#E2553A', '#EDC04A', '#8EC9E8', '#8FD18B', '#F29BB5'];
+    function rng(a) { return function () { a = a + 0x6D2B79F5 | 0; var t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+    function st(col, w, dash) { return ' fill="none" stroke="' + col + '" stroke-width="' + (w || 1.6) + '" stroke-dasharray="' + (dash || '4 3') + '" stroke-linecap="round" stroke-linejoin="round"'; }
+    // motifs drawn around 0,0 within a radius of about 30
+    var M = {
+      lotus: function (a, b) { var g = '', i; for (i = 0; i < 8; i++) g += '<ellipse cy="-16" rx="6" ry="12" transform="rotate(' + i * 45 + ')"' + st(a) + '/>'; for (i = 0; i < 8; i++) g += '<ellipse cy="-27" rx="3" ry="5" transform="rotate(' + (i * 45 + 22.5) + ')"' + st(b, 1.4, '2 2') + '/>'; return g + '<circle r="5"' + st(b) + '/>'; },
+      kalka: function (a, b) { return '<path d="M0 -28 C18 -28 26 -6 18 10 C10 26 -14 30 -20 14 C-26 0 -12 -10 0 -6 C8 -3 6 8 -2 8"' + st(a) + '/><path d="M2 -20 C12 -18 18 -4 12 8 C6 18 -8 20 -12 12"' + st(b, 1.3, '2 3') + '/><circle cx="-8" cy="16" r="2" fill="' + b + '"/>'; },
+      fish: function (a, b) { return '<path d="M-26 0 Q-6 -16 16 0 Q-6 16 -26 0 Z M16 0 L28 -10 L26 0 L28 10 Z"' + st(a) + '/><circle cx="-16" cy="-2" r="2" fill="' + b + '"/><path d="M-6 -7 q4 7 0 14 M2 -7 q4 7 0 14"' + st(b, 1.2, '2 2') + '/>'; },
+      bird: function (a, b) { return '<path d="M-14 4 Q-12 -10 2 -10 Q8 -18 14 -14 Q18 -12 22 -12 Q18 -8 14 -6 Q12 10 -6 12 Q-14 12 -14 4 Z"' + st(a) + '/><path d="M-14 4 L-28 -4 M-14 6 L-29 6 M-12 9 L-26 16"' + st(b, 1.4, '3 2') + '/><path d="M-4 0 Q4 -4 8 2"' + st(b, 1.2, '2 2') + '/><circle cx="12" cy="-12" r="1.5" fill="' + b + '"/>'; },
+      tree: function (a, b) { var g = '<path d="M0 30 V-26"' + st(a) + '/>'; for (var i = 0; i < 5; i++) { var y = 20 - i * 11, s = i % 2 ? 1 : -1; g += '<path d="M0 ' + y + ' q' + s * 10 + ' -10 ' + s * 20 + ' -6 q' + -s * 8 + ' 9 ' + -s * 20 + ' 6"' + st(i % 2 ? b : a, 1.4, '3 2') + '/>'; } return g + '<circle cy="-30" r="4"' + st(b) + '/>'; },
+      wheel: function (a, b) { var g = '<circle r="24"' + st(a) + '/><circle r="8"' + st(b) + '/>'; for (var i = 0; i < 12; i++) g += '<path d="M0 -11 V-21" transform="rotate(' + i * 30 + ')"' + st(i % 2 ? a : b, 1.3, '2 2') + '/>'; return g; },
+      buti: function (a, b) { var g = ''; for (var i = 0; i < 6; i++) g += '<ellipse cy="-6" rx="3" ry="5" transform="rotate(' + i * 60 + ')"' + st(a, 1.3, '2 2') + '/>'; return g + '<circle r="2.4" fill="' + b + '"/>'; }
+    };
+    var KEYS = ['lotus', 'kalka', 'fish', 'bird', 'tree', 'wheel'];
+    var BANDS = ['zigzag', 'wave', 'scallop', 'chain', 'leafy'];
+    function band(type, x1, y1, x2, y2, col) {
+      var L = Math.hypot(x2 - x1, y2 - y1), ang = Math.atan2(y2 - y1, x2 - x1) * 180 / Math.PI, d = '', i, k = 14;
+      if (type === 'zigzag') { d = 'M0 0'; for (i = k / 2; i <= L; i += k / 2) d += ' L' + i + ' ' + ((i / (k / 2)) % 2 ? -5 : 5); }
+      else if (type === 'wave') { d = 'M0 0'; for (i = 0; i + k <= L; i += k) d += ' q' + k / 2 + ' ' + ((i / k) % 2 ? 7 : -7) + ' ' + k + ' 0'; }
+      else if (type === 'scallop') { for (i = 0; i + k <= L; i += k) d += 'M' + i + ' 0 a' + k / 2 + ' ' + k / 2 + ' 0 0 1 ' + k + ' 0 '; }
+      else if (type === 'chain') { for (i = 6; i + 5 < L; i += 16) d += 'M' + (i - 5) + ' 0 a5 4 0 1 0 10 0 a5 4 0 1 0 -10 0 '; }
+      else { d = 'M0 0 H' + L.toFixed(0); for (i = 10; i < L; i += 20) d += ' M' + i + ' 0 q4 -8 10 -8 q-2 6 -10 8'; }
+      return '<path transform="translate(' + x1 + ' ' + y1 + ') rotate(' + ang + ')" d="' + d + '"' + st(col, 1.5, type === 'leafy' ? '3 2.5' : '3.5 3') + '/>';
+    }
+    function draw(panel) {
+      var W = panel.offsetWidth, H = panel.offsetHeight;
+      if (!W || !H) return;
+      var r = rng(+panel.dataset.seed), pick = function (a) { return a[Math.floor(r() * a.length)]; };
+      panel.style.setProperty('--pcloth', 'rgba(' + pick(CLOTH) + ',.96)');
+      var a = pick(THREAD), b = pick(THREAD.filter(function (c) { return c !== a; })), cream = '#F6EDD3';
+      var sm = W < 520, m = sm ? 5 : 8, e = sm ? 13 : 22, c0 = sm ? 30 : 46, inn = sm ? 21 : 34, g = '';
+      // frame: running-stitch edge, decorative band, dotted inner line
+      g += '<rect x="' + m + '" y="' + m + '" width="' + (W - 2 * m) + '" height="' + (H - 2 * m) + '" rx="16"' + st(cream, 1.6, '5 4') + ' opacity=".7"/>';
+      var bt = pick(BANDS);
+      [[c0, e, W - c0, e], [W - e, c0, W - e, H - c0], [W - c0, H - e, c0, H - e], [e, H - c0, e, c0]].forEach(function (s) { g += band(bt, s[0], s[1], s[2], s[3], a); });
+      g += '<rect x="' + inn + '" y="' + inn + '" width="' + (W - 2 * inn) + '" height="' + (H - 2 * inn) + '" rx="10"' + st(b, 1.2, '1.5 4') + ' opacity=".5"/>';
+      // matching corners, rotated like a folded kantha
+      var cm = pick(['buti', 'lotus', 'kalka', 'wheel']);
+      [[e + 2, e + 2, 0], [W - e - 2, e + 2, 90], [W - e - 2, H - e - 2, 180], [e + 2, H - e - 2, 270]].forEach(function (p) {
+        g += '<g transform="translate(' + p[0] + ' ' + p[1] + ') rotate(' + p[2] + ') scale(' + (cm === 'buti' ? 1.3 : .55) * (sm ? .7 : 1) + ')">' + M[cm](b, a) + '</g>';
+      });
+      // one big faint medallion, like the centre-piece of a kantha
+      var big = pick(KEYS), sc = Math.min(W, H) / 70 * (.7 + r() * .5);
+      g += '<g opacity=".07" transform="translate(' + (W * (.55 + r() * .3)) + ' ' + (H * (.35 + r() * .3)) + ') rotate(' + Math.round(r() * 60 - 30) + ') scale(' + sc + ')">' + M[big](cream, a).replace(/ stroke-width="[\d.]+"/g, ' vector-effect="non-scaling-stroke" stroke-width="2.2"') + '</g>';
+      // scattered buti and small creatures
+      var n = Math.round(W * H / 60000);
+      for (var i = 0; i < n; i++) {
+        var k = r() < .7 ? 'buti' : pick(['fish', 'bird', 'kalka']);
+        g += '<g opacity=".16" transform="translate(' + (50 + r() * (W - 100)) + ' ' + (50 + r() * (H - 100)) + ') rotate(' + Math.round(r() * 360) + ') scale(' + (k === 'buti' ? .9 : .45) + ')">' + M[k](pick(THREAD), pick(THREAD)) + '</g>';
+      }
+      var svg = panel.querySelector(':scope > .kq');
+      if (!svg) { svg = document.createElementNS(NS, 'svg'); svg.setAttribute('class', 'kq'); svg.setAttribute('aria-hidden', 'true'); panel.prepend(svg); }
+      svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+      svg.innerHTML = g;
+      panel.classList.add('kq-on');
+    }
+    var panels = document.querySelectorAll('.panel');
+    panels.forEach(function (p) { p.dataset.seed = Math.floor(Math.random() * 1e9); draw(p); });
+    if ('ResizeObserver' in window) {
+      var last = new WeakMap();
+      var ro = new ResizeObserver(function (es) { es.forEach(function (en) { var k = Math.round(en.contentRect.width) + 'x' + Math.round(en.contentRect.height); if (last.get(en.target) !== k) { last.set(en.target, k); draw(en.target); } }); });
+      panels.forEach(function (p) { ro.observe(p); });
+    }
+  })();
+
+  /* ── far tree line & paddy (seeded so it is stable) ── */
+  var seed = 7;
+  function rnd() { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; }
+  (function buildFar() {
+    var svg = $('farSvg'), html = '';
+    var d = 'M0 170', x = 0;
+    while (x < 1600) { var w = 30 + rnd() * 50, h = 14 + rnd() * 26; d += ' q' + (w / 2).toFixed(1) + ' ' + (-h).toFixed(1) + ' ' + w.toFixed(1) + ' 0'; x += w; }
+    d += ' V260 H0Z';
+    html += '<path d="' + d + '" fill="#24552B"/>';
+    for (var i = 0; i < 16; i++) {
+      var px = 40 + rnd() * 1520, ph = 50 + rnd() * 40, lean = (rnd() - .5) * 16;
+      html += '<path d="M' + px + ' 170 q' + lean / 2 + ' ' + (-ph / 2) + ' ' + lean + ' ' + (-ph) + '" stroke="#3a4a2a" stroke-width="3" fill="none"/>';
+      var tx = px + lean, ty = 170 - ph;
+      html += '<path d="M' + tx + ' ' + ty + ' q-14 -6 -24 6 M' + tx + ' ' + ty + ' q14 -6 24 6 M' + tx + ' ' + ty + ' q-6 -14 -18 -14 M' + tx + ' ' + ty + ' q6 -14 18 -14" stroke="#1F4A25" stroke-width="5" fill="none" stroke-linecap="round"/>';
+    }
+    html += '<path d="M0 186 Q400 176 800 184 T1600 182 V260 H0Z" fill="#6E9E3A"/>';
+    for (var r = 0; r < 6; r++) {
+      var y = 196 + r * 11;
+      html += '<path d="M0 ' + y + ' Q400 ' + (y - 6) + ' 800 ' + (y + 2) + ' T1600 ' + y + '" fill="none" stroke="rgba(246,237,211,' + (.25 + r * .06) + ')" stroke-width="1.4" stroke-dasharray="6 5"/>';
+    }
+    svg.innerHTML = html;
+  })();
+
+  /* ── stars ── */
+  (function () { var s = $('stars'), f = document.createDocumentFragment();
+    for (var i = 0; i < 90; i++) { var e = document.createElement('i'); e.style.left = (rnd() * 100) + '%'; e.style.top = (rnd() * 100) + '%'; e.style.opacity = (.3 + rnd() * .7).toFixed(2); f.appendChild(e); }
+    s.appendChild(f); })();
+
+  /* ── season (Bengali six seasons, by Gregorian approximation) ── */
+  var SEASONS = {
+    grishmo:  { bn: 'গ্রীষ্ম',  w: { clear: 45, partly: 25, storm: 20, rain: 10 } },
+    borsha:   { bn: 'বর্ষা',    w: { rain: 35, storm: 12, overcast: 25, partly: 20, drizzle: 8 } },
+    shorot:   { bn: 'শরৎ',     w: { partly: 50, clear: 30, drizzle: 20 } },
+    hemonto:  { bn: 'হেমন্ত',   w: { clear: 40, partly: 30, fog: 30 } },
+    sheet:    { bn: 'শীত',     w: { fog: 45, clear: 35, partly: 20 } },
+    boshonto: { bn: 'বসন্ত',    w: { clear: 50, partly: 35, drizzle: 15 } }
+  };
+  function seasonOf(d) {
+    var k = d.getMonth() * 100 + d.getDate();
+    if (k >= 314 && k < 515) return 'grishmo';
+    if (k >= 515 && k < 716) return 'borsha';
+    if (k >= 716 && k < 916) return 'shorot';
+    if (k >= 916 && k < 1116) return 'hemonto';
+    if (k >= 1116 || k < 113) return 'sheet';
+    return 'boshonto';
+  }
+  var season = seasonOf(new Date());
+  body.dataset.season = season;
+
+  /* ── weather ── */
+  var WX = {
+    clear:    { bn: 'পরিষ্কার আকাশ',      clouds: 2,  grey: 0,   dark: 0,   rain: 0,   fog: 0 },
+    partly:   { bn: 'আংশিক মেঘলা',        clouds: 7,  grey: .05, dark: 0,   rain: 0,   fog: 0 },
+    overcast: { bn: 'মেঘলা আকাশ',         clouds: 12, grey: .55, dark: .18, rain: 0,   fog: .12 },
+    drizzle:  { bn: 'গুঁড়ি গুঁড়ি বৃষ্টি',  clouds: 10, grey: .45, dark: .15, rain: 110, fog: .15 },
+    rain:     { bn: 'ঝুম বৃষ্টি',          clouds: 13, grey: .65, dark: .3,  rain: 420, fog: .2 },
+    storm:    { bn: season === 'borsha' ? 'ঝড়-বৃষ্টি' : 'কালবৈশাখী ঝড়', clouds: 15, grey: .78, dark: .45, rain: 650, fog: .1, lightning: true, wind: 1 },
+    fog:      { bn: 'ঘন কুয়াশা',          clouds: 3,  grey: .35, dark: .05, rain: 0,   fog: .9 }
+  };
+  var ORDER = ['clear', 'partly', 'overcast', 'drizzle', 'rain', 'storm', 'fog'];
+  function pickWeather() {
+    var w = SEASONS[season].w, total = 0, k;
+    var h = new Date().getHours();
+    for (k in w) total += w[k];
+    var r = Math.random() * total;
+    for (k in w) { r -= w[k]; if (r <= 0) break; }
+    if (k === 'fog' && h >= 11 && h < 20) k = 'partly'; // kuasha is a morning/night thing
+    return k;
+  }
+  var wxKey = pickWeather();
+  // preview: ?t=21:30&wx=rain
+  var q = new URLSearchParams(location.search);
+  if (WX[q.get('wx')]) wxKey = q.get('wx');
+
+  /* ── sun maths (Shariatpur, 23.2°N) driven by the browser clock ── */
+  var LAT = 23.2 * Math.PI / 180;
+  var override = null;
+  var qt = /^(\d{1,2}):(\d{2})$/.exec(q.get('t') || '');
+  if (qt) override = +qt[1] * 60 + +qt[2];
+  function nowMin() { var d = new Date(); return d.getHours() * 60 + d.getMinutes() + d.getSeconds() / 60; }
+  function dayOfYear() { var d = new Date(); return Math.floor((d - new Date(d.getFullYear(), 0, 0)) / 864e5); }
+  function solar(min) {
+    var dec = 23.44 * Math.PI / 180 * Math.sin(2 * Math.PI * (284 + dayOfYear()) / 365);
+    var H = (min / 60 - 12) * 15 * Math.PI / 180;
+    var e = Math.asin(Math.sin(LAT) * Math.sin(dec) + Math.cos(LAT) * Math.cos(dec) * Math.cos(H)) * 180 / Math.PI;
+    var ws = Math.acos(-Math.tan(LAT) * Math.tan(dec));
+    return { e: e, h: H / ws };
+  }
+
+  function hex(c) { return [parseInt(c.substr(1, 2), 16), parseInt(c.substr(3, 2), 16), parseInt(c.substr(5, 2), 16)]; }
+  function mix(a, b, t) { var A = hex(a), B = hex(b); return '#' + A.map(function (v, i) { return Math.round(v + (B[i] - v) * t).toString(16).padStart(2, '0'); }).join(''); }
+  function dim(c, t) { return mix(c, '#000000', t); }
+  var SKY = [
+    [-18, '#050a1c', '#0a1430', '#121d42'],
+    [-10, '#0a1534', '#1b2a5a', '#373c70'],
+    [-4,  '#1f2f66', '#6a4d82', '#e07a5f'],
+    [2,   '#3d5a9e', '#e8986a', '#f6c27a'],
+    [8,   '#4f86c6', '#9cc3e0', '#f4d9a8'],
+    [20,  '#3f8fd6', '#8fc4ec', '#d8ecf5'],
+    [90,  '#2f7fd0', '#7ab8ea', '#cfe7f7']
+  ];
+  function skyAt(e) {
+    if (e <= SKY[0][0]) return SKY[0].slice(1);
+    for (var i = 1; i < SKY.length; i++) {
+      if (e <= SKY[i][0]) {
+        var a = SKY[i - 1], b = SKY[i], t = (e - a[0]) / (b[0] - a[0]);
+        return [mix(a[1], b[1], t), mix(a[2], b[2], t), mix(a[3], b[3], t)];
+      }
+    }
+    return SKY[SKY.length - 1].slice(1);
+  }
+  function partOfDay(min) {
+    var h = min / 60;
+    if (h >= 4 && h < 6) return 'ভোর';
+    if (h >= 6 && h < 12) return 'সকাল';
+    if (h >= 12 && h < 15) return 'দুপুর';
+    if (h >= 15 && h < 17.5) return 'বিকেল';
+    if (h >= 17.5 && h < 19) return 'সন্ধ্যা';
+    return 'রাত';
+  }
+  function clock(min) {
+    var h = Math.floor(min / 60) % 24, m = Math.floor(min % 60), h12 = h % 12 || 12;
+    return bnNum(h12 + ':' + String(m).padStart(2, '0'));
+  }
+
+  var sun = $('sun'), moon = $('moon');
+  function render() {
+    var min = override == null ? nowMin() : override;
+    var s = solar(min), w = WX[wxKey];
+    var vw = innerWidth, vh = innerHeight, horizon = vh * .72;
+
+    var sky = skyAt(s.e);
+    if (s.h > 0 && s.e < 10 && s.e > -8) sky[1] = mix(sky[1], '#d0688c', .25); // dusk is pinker than dawn
+    sky = sky.map(function (c) { return dim(mix(c, '#7d8794', w.grey * (s.e > 0 ? 1 : .4)), w.dark); });
+    root.style.setProperty('--sky-top', sky[0]);
+    root.style.setProperty('--sky-mid', sky[1]);
+    root.style.setProperty('--sky-bot', sky[2]);
+
+    // sun across an arc, sunrise left (east) to sunset right (west)
+    var sx = vw * (.5 + Math.max(-1.1, Math.min(1.1, s.h)) * .42);
+    var sy = horizon - Math.max(-10, s.e) / 75 * vh * .62;
+    sun.style.transform = 'translate(' + sx + 'px,' + sy + 'px)';
+    sun.style.opacity = s.e > -3 ? Math.max(0, 1 - w.grey * 1.3) : 0;
+    var mh = s.h > 0 ? s.h - 2 : s.h + 2; // moon roughly opposite
+    var mx = vw * (.5 + Math.max(-1.1, Math.min(1.1, mh)) * .42);
+    var my = vh * .14 + Math.abs(mh) * vh * .3;
+    moon.style.transform = 'translate(' + mx + 'px,' + my + 'px)';
+    moon.style.opacity = s.e < -2 ? Math.max(0, 1 - w.grey * 1.3) : 0;
+
+    var night = Math.max(0, Math.min(1, (-s.e + 2) / 10));
+    root.style.setProperty('--night', night.toFixed(2));
+    root.style.setProperty('--stars', (night * (1 - Math.min(1, w.grey * 1.4))).toFixed(2));
+
+    // land lighting: brightness from sun height, warm sepia near horizon, blue at night
+    var day = Math.max(0, Math.min(1, (s.e + 6) / 26));
+    var bright = (.32 + .68 * day) * (1 - w.dark * .55);
+    var golden = s.e > -4 && s.e < 12 ? (1 - Math.abs(s.e - 4) / 8) * .45 : 0;
+    var f = 'brightness(' + bright.toFixed(2) + ') saturate(' + (1 - w.grey * .4).toFixed(2) + ')';
+    if (golden > 0) f += ' sepia(' + golden.toFixed(2) + ')';
+    if (night > .3) f += ' saturate(' + (1 - night * .45).toFixed(2) + ') contrast(' + (1 - night * .1).toFixed(2) + ')';
+    root.style.setProperty('--land-filter', f);
+
+    // shadows fall away from the sun; long when low, faint under cloud or at night
+    var lowness = s.e > 0 ? Math.min(3, 1 / Math.max(Math.tan(s.e * Math.PI / 180), .35)) : 1;
+    root.style.setProperty('--sh-x', (-Math.max(-1, Math.min(1, s.h)) * 18 * lowness).toFixed(1) + 'px');
+    root.style.setProperty('--sh-sx', (1 + (lowness - 1) * .35).toFixed(2));
+    root.style.setProperty('--sh-op', (s.e > 0 ? .38 * (1 - w.grey * .8) : .08).toFixed(2));
+
+    var cloudCol = night > .5 ? mix('#4a5272', '#20263a', w.grey) : mix('#fbf6ea', '#5b6270', w.grey * (1 + w.dark));
+    root.style.setProperty('--cloud', golden > .1 ? mix(cloudCol, '#ffc9a0', golden) : cloudCol);
+
+    body.dataset.day = s.e > 2 ? '1' : '0';
+    body.dataset.calm = (w.rain === 0 && wxKey !== 'fog') ? '1' : '0';
+    $('fog').style.opacity = w.fog;
+
+    var label = SEASONS[season].bn + ' · ' + partOfDay(min) + ' ' + clock(min) + ' · ' + w.bn;
+    $('statusText').textContent = 'শরীয়তপুর · ' + label;
+    $('skyLabel').textContent = label;
+    if (override == null) $('timeRange').value = Math.round(min);
+    fxState.night = night; fxState.day = day;
+    if (!running && drops) { running = true; requestAnimationFrame(tick); }
+  }
+
+  /* ── clouds ── */
+  function buildClouds() {
+    var c = $('clouds'); c.innerHTML = '';
+    var n = WX[wxKey].clouds, w = WX[wxKey];
+    for (var i = 0; i < n; i++) {
+      var el = document.createElement('div');
+      el.className = 'cloud';
+      var size = 120 + Math.random() * 220 + w.grey * 160;
+      var dur = (w.wind ? 50 : 110) + Math.random() * 120;
+      el.style.width = size + 'px';
+      el.style.top = (Math.random() * 70) + '%';
+      el.style.opacity = (.75 + Math.random() * .25).toFixed(2);
+      el.style.animationDuration = dur + 's';
+      el.style.animationDelay = (-Math.random() * dur) + 's';
+      el.innerHTML = '<svg viewBox="0 0 160 80"><use href="#cloud"/></svg>';
+      c.appendChild(el);
+    }
+  }
+
+  /* ── rain, fireflies, lightning on one canvas ── */
+  var cv = $('fx'), ctx = cv.getContext('2d'), dpr = Math.min(2, devicePixelRatio || 1);
+  var fxState = { night: 0, day: 1 }, drops = [], flies = [], running = false;
+  function sizeCanvas() { cv.width = innerWidth * dpr; cv.height = innerHeight * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); }
+  function setupFx() {
+    var w = WX[wxKey];
+    var count = Math.round(w.rain * Math.min(1.4, innerWidth / 1200));
+    drops = [];
+    for (var i = 0; i < count; i++) drops.push({ x: Math.random() * innerWidth, y: Math.random() * innerHeight, l: 10 + Math.random() * 16, v: 9 + Math.random() * 9 + (w.wind ? 6 : 0) });
+    flies = [];
+    for (var j = 0; j < 28; j++) flies.push({ x: Math.random() * innerWidth, y: innerHeight * (.55 + Math.random() * .42), p: Math.random() * 6.3, s: .3 + Math.random() * .6 });
+    if (!running) { running = true; requestAnimationFrame(tick); }
+  }
+  function tick() {
+    var w = WX[wxKey], W = innerWidth, H = innerHeight;
+    ctx.clearRect(0, 0, W, H);
+    var slant = w.wind ? 4.5 : 1.5;
+    if (drops.length) {
+      ctx.strokeStyle = fxState.night > .5 ? 'rgba(170,190,220,.45)' : 'rgba(225,235,245,.55)';
+      ctx.lineWidth = 1.1;
+      ctx.beginPath();
+      for (var i = 0; i < drops.length; i++) {
+        var d = drops[i];
+        ctx.moveTo(d.x, d.y); ctx.lineTo(d.x + slant * d.l / 10, d.y + d.l);
+        if (!reduce) { d.y += d.v; d.x += slant * d.v / 10; if (d.y > H) { d.y = -20; d.x = Math.random() * W - 40; } }
+      }
+      ctx.stroke();
+    }
+    var showFlies = fxState.night > .6 && w.rain === 0;
+    if (showFlies) {
+      var t = performance.now() / 1000;
+      for (var j = 0; j < flies.length; j++) {
+        var f = flies[j], a = (Math.sin(t * 1.6 + f.p) + 1) / 2;
+        var fx = f.x + Math.sin(t * f.s + f.p) * 30, fy = f.y + Math.cos(t * f.s * .8 + f.p) * 18;
+        var g = ctx.createRadialGradient(fx, fy, 0, fx, fy, 9);
+        g.addColorStop(0, 'rgba(220,255,140,' + (.9 * a) + ')'); g.addColorStop(1, 'rgba(220,255,140,0)');
+        ctx.fillStyle = g; ctx.beginPath(); ctx.arc(fx, fy, 9, 0, 6.3); ctx.fill();
+      }
+    }
+    if (!reduce && (drops.length || showFlies)) requestAnimationFrame(tick); else running = false;
+  }
+  var boltTimer;
+  function lightning() {
+    clearTimeout(boltTimer);
+    if (!WX[wxKey].lightning || reduce) return;
+    boltTimer = setTimeout(function () {
+      var fl = $('flash'); fl.classList.remove('on'); void fl.offsetWidth; fl.classList.add('on');
+      lightning();
+    }, 3500 + Math.random() * 7000);
+  }
+
+  function applyWeather() { buildClouds(); render(); setupFx(); lightning(); }
+
+  /* ── parallax: village sides drift apart and sink at different speeds ── */
+  var layers = [
+    { el: $('far'),   x: 0,     y: .05 },
+    { el: $('lMid'),  x: -.06,  y: .10 },
+    { el: $('rMid'),  x: .06,   y: .10 },
+    { el: $('lNear'), x: -.16,  y: .2 },
+    { el: $('rNear'), x: .16,   y: .2 }
+  ];
+  var ticking = false;
+  function parallax() {
+    ticking = false;
+    var y = scrollY, max = innerWidth * .12;
+    layers.forEach(function (L) {
+      var dx = Math.max(-max, Math.min(max, y * L.x));
+      L.el.style.transform = 'translate3d(' + dx.toFixed(1) + 'px,' + (y * L.y).toFixed(1) + 'px,0)';
+    });
+  }
+  if (!reduce) addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(parallax); } }, { passive: true });
+
+  /* ── controls ── */
+  var range = $('timeRange'), live = $('liveBtn');
+  range.addEventListener('input', function () { override = +range.value; live.setAttribute('aria-pressed', 'false'); render(); setupFx(); });
+  live.addEventListener('click', function () { override = null; live.setAttribute('aria-pressed', 'true'); render(); setupFx(); });
+  $('wxBtn').addEventListener('click', function () { wxKey = ORDER[(ORDER.indexOf(wxKey) + 1) % ORDER.length]; applyWeather(); });
+
+  var pageTitle = document.title;
+  document.addEventListener('visibilitychange', function () { document.title = document.hidden ? 'আবার আসবেন | Shamim Reza' : pageTitle; });
+
+  addEventListener('resize', function () { sizeCanvas(); render(); parallax(); });
+  if (override != null) live.setAttribute('aria-pressed', 'false');
+  sizeCanvas();
+  applyWeather();
+  parallax();
+  setInterval(function () { if (override == null) render(); }, 30000);
+})();
+</script>
+</body>
+</html>
