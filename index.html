@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Shamim Reza | Laravel developer &amp; business software, Shariatpur</title>
-<meta name="description" content="Shamim Reza (শামীম রেজা) builds business software for Bangladeshi traders: KarbarX ERP, NirmanX, PawnaX, KarigorX and KhabarX. Laravel, Blade and AdminLTE, from 20 years in the tiles and sanitary trade in Shariatpur.">
+<title>Shamim Reza | Guptodhan, KarbarX &amp; software from Shariatpur</title>
+<meta name="description" content="Shamim Reza (শামীম রেজা) builds software for Bangladesh from Shariatpur: Guptodhan, a hyperlocal bazaar sold as an upazila franchise; KarbarX, the shop ERP that makes its own Bangla phone calls; and Srijonshil, the NGO app a village field worker runs from his phone.">
 <meta name="author" content="Shamim Reza">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#7B2A22">
@@ -18,15 +18,15 @@
 <link rel="alternate" hreflang="x-default" href="https://shamim.karbarx.com/">
 <!-- share previews (Facebook, WhatsApp, LinkedIn, X) -->
 <meta property="og:type" content="profile">
-<meta property="og:title" content="Shamim Reza | Business software from the shop counter">
-<meta property="og:description" content="Laravel developer from Shariatpur building ERP, B2B and ledger software for Bangladeshi traders.">
+<meta property="og:title" content="Shamim Reza | Software from a Bangladeshi village">
+<meta property="og:description" content="Guptodhan, an upazila bazaar franchise. KarbarX, the ERP that calls customers. Srijonshil, an NGO run from a phone. Built in Shariatpur.">
 <meta property="og:url" content="https://shamim.karbarx.com/">
 <meta property="og:site_name" content="Shamim Reza">
 <meta property="og:image" content="https://shamim.karbarx.com/og.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Shamim Reza, stitched in nakshi kantha over a Bangladeshi village">
+<meta property="og:image:alt" content="Shamim Reza on a nakshi kantha card over a 3D Bangladeshi village road: a bazaar franchise for every upazila, and an ERP that phones customers for you">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="bn_BD">
 <meta property="profile:first_name" content="Shamim">
@@ -48,15 +48,16 @@
   "address": { "@type": "PostalAddress", "addressLocality": "Shariatpur", "addressCountry": "BD" },
   "sameAs": ["https://www.linkedin.com/in/shamimsk/", "https://wa.me/8801970598449"],
   "worksFor": { "@type": "Organization", "name": "KarbarX Technologies", "url": "https://karbarx.com" },
-  "knowsAbout": ["Laravel", "Blade", "AdminLTE", "MySQL replication", "Cloudflare", "Ubuntu servers", "ERP software", "Retail and wholesale business", "Tiles and sanitary trade"],
+  "knowsAbout": ["Laravel", "PHP", "Blade", "Tailwind CSS", "Alpine.js", "AdminLTE", "Multi-tenant SaaS", "Franchise platforms", "Double-entry ledgers", "MySQL replication", "Cloudflare", "Ubuntu servers", "Progressive web apps", "ERP software", "Retail and wholesale business", "Tiles and sanitary trade"],
   "knowsLanguage": ["bn", "en"],
   "owns": [
-    { "@type": "SoftwareApplication", "name": "KarbarX", "applicationCategory": "BusinessApplication", "url": "https://karbarx.com", "description": "ERP for small and medium traders in Bangladesh." },
+    { "@type": "SoftwareApplication", "name": "Guptodhan", "applicationCategory": "ShoppingApplication", "url": "https://guptodhan.com", "description": "Hyperlocal same-day bazaar for upazila towns, run as a franchise on one multi-tenant platform." },
+    { "@type": "SoftwareApplication", "name": "KarbarX", "applicationCategory": "BusinessApplication", "url": "https://karbarx.com", "description": "ERP, POS and accounting for Bangladeshi shops, with automatic Bangla phone calls, a business score and a 3D tile and paint visualizer." },
     { "@type": "SoftwareApplication", "name": "NirmanX", "applicationCategory": "BusinessApplication", "description": "B2B building-materials marketplace for shopkeepers." },
     { "@type": "SoftwareApplication", "name": "PawnaX", "applicationCategory": "FinanceApplication", "description": "Digital baaki khata (credit ledger) with SMS reminders." },
     { "@type": "SoftwareApplication", "name": "KarigorX", "applicationCategory": "BusinessApplication", "description": "Hire and pay construction mistris and contractors." },
     { "@type": "SoftwareApplication", "name": "KhabarX", "applicationCategory": "LifestyleApplication", "description": "Home-cooked meal subscriptions." },
-    { "@type": "SoftwareApplication", "name": "Srijonshil", "applicationCategory": "BusinessApplication", "url": "https://srijonshil.karbarx.com", "description": "Management platform for small NGOs." }
+    { "@type": "SoftwareApplication", "name": "Srijonshil", "applicationCategory": "BusinessApplication", "url": "https://srijonshil.karbarx.com", "description": "Savings and loan collection app for a village NGO, run from a phone in Bangla." }
   ]
 }
 </script>
@@ -65,8 +66,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Kalam:wght@400;700&family=Tiro+Bangla&display=swap">
 <style>
 /* Scene: a living Bangladeshi village stitched like a nakshi kantha.
-   Fixed sky (driven by browser time + sun maths), village layers on the left and right
-   that drift apart as you scroll, random seasonal weather, glass "kantha" panels on top. */
+   Fixed sky (driven by browser time + sun maths) and random seasonal weather; scrolling walks
+   a village path in 3D past kantha panels hung by the roadside, and loops back home. */
 :root {
   --thread: #F6EDD3;
   --thread-soft: #EEEBD9;
@@ -108,6 +109,7 @@ body {
 .sky { position: absolute; inset: 0; background: linear-gradient(180deg, var(--sky-top) 0%, var(--sky-mid) 55%, var(--sky-bot) 100%); transition: background 2s linear; }
 .stars { position: absolute; inset: 0 0 30% 0; opacity: var(--stars); transition: opacity 2s; }
 .stars i { position: absolute; width: 2px; height: 2px; border-radius: 50%; background: #fff; box-shadow: 0 0 4px #fff; }
+.sky-pan { position: absolute; inset: 0; will-change: transform; }
 .sun, .moon { position: absolute; left: 0; top: 0; border-radius: 50%; will-change: transform; transition: opacity 1.5s; }
 .sun { width: 92px; height: 92px; margin: -46px 0 0 -46px; background: radial-gradient(circle, #fff8d6 0 28%, #ffd76a 42%, rgba(255,190,80,.45) 58%, rgba(255,170,60,0) 72%); }
 .sun::after { content: ""; position: absolute; inset: 17px; border-radius: 50%; border: 2px dashed rgba(255,250,230,.75); }
@@ -124,9 +126,6 @@ body[data-day="1"][data-calm="1"] .birds { opacity: .8; }
 .birds path { fill: none; stroke: #1d2a33; stroke-width: 2; stroke-linecap: round; animation: flap .6s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center; }
 @keyframes flap { to { transform: scaleY(.45); } }
 
-.kite { position: absolute; top: 14%; right: 22%; width: 70px; opacity: 0; transform-origin: 50% 100%; animation: kite 6s ease-in-out infinite alternate; }
-body[data-day="1"][data-calm="1"] .kite { opacity: 1; }
-@keyframes kite { from { transform: rotate(-6deg) translateY(0); } to { transform: rotate(7deg) translateY(-14px); } }
 
 .land { position: absolute; bottom: 0; will-change: transform; filter: var(--land-filter); transition: filter 2s; }
 .land svg { display: block; width: 100%; height: auto; overflow: visible; }
@@ -199,8 +198,9 @@ body[data-season="boshonto"] .s-boshonto { display: inline; }
   background: rgba(246,237,211,.1); border: 1px dashed rgba(246,237,211,.45);
   font-family: var(--bangla);
 }
-.status .dot { width: 8px; height: 8px; border-radius: 50%; background: #7CE38B; box-shadow: 0 0 0 0 rgba(124,227,139,.6); animation: pulse 2s infinite; }
-@keyframes pulse { to { box-shadow: 0 0 0 10px rgba(124,227,139,0); } }
+.status .dot { position: relative; width: 8px; height: 8px; border-radius: 50%; background: #7CE38B; }
+.status .dot::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: rgba(124,227,139,.6); animation: pulse 2s infinite; }
+@keyframes pulse { to { transform: scale(3.4); opacity: 0; } }
 .name { display: block; width: 100%; max-width: 560px; margin: 14px auto 0; height: auto; overflow: visible; }
 .name text { font-family: var(--display); font-weight: 700; text-anchor: middle; fill: rgba(246,237,211,.92); paint-order: stroke; stroke: var(--thread); stroke-width: 1.6; stroke-dasharray: 3.6 3.2; stroke-linecap: round; stroke-linejoin: round; }
 .name text.bn-name { font-family: var(--bangla); font-weight: 400; fill: var(--kodom); stroke: none; animation: none; }
@@ -209,7 +209,7 @@ body[data-season="boshonto"] .s-boshonto { display: inline; }
 .name.sewn text.en { visibility: hidden; }
 #nameSew .fill { fill: rgba(246,237,211,.94); }
 #nameSew .seam { fill: none; stroke: var(--krishnachura); stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
-.tagline { margin: 10px auto 0; max-width: 32ch; font-family: var(--display); font-size: clamp(1.25rem, 3vw, 1.6rem); line-height: 1.45; text-wrap: balance; }
+.tagline { margin: 10px auto 0; max-width: 34ch; font-family: var(--display); font-size: clamp(1.25rem, 3vw, 1.6rem); line-height: 1.45; text-wrap: balance; }
 .tagline-bn { margin: 10px auto 0; max-width: 40ch; color: var(--kodom); font-family: var(--bangla); text-wrap: balance; }
 .ctas { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-top: 26px; }
 .btn { display: inline-flex; align-items: center; gap: 8px; border-radius: 999px; padding: 11px 26px; font-weight: 600; text-decoration: none; transition: transform .2s, background-color .2s, color .2s; }
@@ -292,7 +292,7 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid 
 .card a:hover { color: var(--accent); }
 
 /* ship flow */
-.flow { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0; margin: 0; padding: 0; list-style: none; }
+.flow { display: grid; grid-template-columns: repeat(var(--n, 5), minmax(0, 1fr)); gap: 0; margin: 0; padding: 0; list-style: none; }
 .flow li { position: relative; display: grid; justify-items: center; text-align: center; gap: 8px; padding-inline: 6px; }
 .flow li + li::before { content: ""; position: absolute; top: 40px; left: calc(-50% + 46px); right: calc(50% + 50px); border-top: 2px dashed var(--kodom); }
 .flow li + li::after { content: ""; position: absolute; top: 35px; right: calc(50% + 41px); border: 6px solid transparent; border-right: 0; border-left: 9px solid var(--kodom); }
@@ -342,8 +342,118 @@ footer svg { width: 44px; height: 40px; display: block; margin: 0 auto 6px; }
 .sky-ctl button:hover { background: rgba(246,237,211,.2); }
 .sky-ctl button[aria-pressed="true"] { background: var(--kodom); color: #2a1a06; border-style: solid; }
 
+/* ───────── walking the village (vendor/three.min.js, walk.js) ─────────
+   With WebGL and motion allowed, the page becomes a walk down a village path in 3D: each section is a
+   kantha by the roadside. Stopping at one brings its panel up here, flat and readable.
+   Without it, the page stays a plain stack. */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+#world, .art { display: none; }
+.loop3d #world { display: block; position: absolute; inset: 0; width: 100%; height: 100%; animation: worldIn 1.2s ease-out; }
+@keyframes worldIn { from { opacity: 0; } }
+.loop3d .l-mid, .loop3d .l-near, .loop3d .r-mid, .loop3d .r-near, .loop3d .far, .loop3d .birds { display: none; }
+.loop3d .sky { background: linear-gradient(180deg, var(--sky-top) 0%, var(--sky-mid) 32%, var(--sky-bot) 52%, var(--sky-bot) 100%); }
+.loop3d .page { position: fixed; inset: 0; z-index: 2; padding: 0; pointer-events: none; }
+.loop3d .hero, .loop3d .wrap { display: contents; }
+.loop3d .s3 { position: absolute; left: 0; top: 0; width: min(860px, calc(100vw - 32px)); opacity: 0; visibility: hidden; will-change: transform, opacity; }
+.loop3d .s3.narrow { width: min(720px, calc(100vw - 32px)); }
+.loop3d .s3.on { visibility: visible; pointer-events: auto; }
+.loop3d .s3 > .panel { -webkit-backdrop-filter: none; backdrop-filter: none; }
+/* light running over the cloth's folds as it moves in the wind; it sits under the text */
+.loop3d .s3 > .panel::after {
+  content: ""; position: absolute; inset: 0; z-index: 0; border-radius: inherit; pointer-events: none;
+  background: linear-gradient(100deg, rgba(255,248,230,0) 0%, rgba(255,248,230,.06) 22%, rgba(0,0,0,.09) 48%, rgba(255,248,230,.05) 72%, rgba(255,248,230,0) 100%) var(--fold, 0) 0 / 640px 100% repeat-x;
+  opacity: var(--fold-o, 1);
+}
+.loop3d footer { margin-top: 16px; }
+.hero .s3 { width: 100%; max-width: 720px; }
+
+/* chapters: where you are on the walk, and a way to jump */
+.chapters {
+  position: fixed; z-index: 6; top: max(10px, env(safe-area-inset-top, 0px)); left: 50%; transform: translateX(-50%);
+  max-width: calc(100vw - 24px); padding: 4px; border-radius: 999px;
+  background: rgba(10, 24, 16, .74); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+  border: 1px dashed rgba(246,237,211,.4); box-shadow: 0 10px 30px -10px rgba(0,0,0,.6);
+  overflow-x: auto; scrollbar-width: none; overscroll-behavior-x: contain;
+}
+.chapters::-webkit-scrollbar { display: none; }
+.chapters ol { display: flex; gap: 2px; margin: 0; padding: 0; list-style: none; }
+.chapters a { display: flex; align-items: center; min-height: 40px; padding: 0 14px; border-radius: 999px; color: var(--thread); text-decoration: none; font-size: .88rem; font-weight: 500; line-height: 1; white-space: nowrap; transition: background-color .25s, color .25s; }
+.chapters a:hover { background: rgba(246,237,211,.12); }
+.chapters a[aria-current] { background: var(--kodom); color: #2a1a06; }
+.chapters a:focus-visible, .chapters button:focus-visible { outline-offset: -3px; }
+.chapters .mode { display: flex; margin-left: 6px; padding-left: 6px; border-left: 1px dashed rgba(246,237,211,.35); }
+.chapters .mode[hidden] { display: none; }
+.chapters button { min-height: 40px; padding: 0 14px; border: 0; border-radius: 999px; background: rgba(246,237,211,.1); color: var(--thread); font: inherit; font-size: .88rem; font-weight: 500; white-space: nowrap; cursor: pointer; transition: background-color .25s; }
+.chapters button:hover { background: rgba(246,237,211,.2); }
+.s3 { scroll-margin-top: 72px; }
+.hero { padding-top: 76px; }
+
+/* the three big pieces of work */
+.lead { margin: 0 0 16px; max-width: 30ch; font-family: var(--display); font-size: clamp(1.35rem, 2.8vw, 1.8rem); font-weight: 700; line-height: 1.3; color: var(--kodom); text-wrap: balance; }
+.prose { margin-bottom: 24px; }
+.lead-bn { margin: -6px 0 16px; font-family: var(--bangla); font-size: 1.15rem; line-height: 1.6; color: var(--thread); }
+.prose p { margin: 0 0 12px; max-width: 66ch; }
+.prose p:last-child { margin-bottom: 0; }
+.chain { margin: 4px 0 28px; }
+.facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 32px; margin: 0 0 26px; padding: 0; list-style: none; }
+.facts li { display: grid; grid-template-columns: 30px minmax(0, 1fr); gap: 14px; padding: 14px 0; border-top: 1.4px dashed rgba(246,237,211,.26); }
+.facts .pict { width: 30px; height: 30px; margin-top: 2px; color: var(--kodom); }
+.facts p { margin: 0; font-size: .98rem; line-height: 1.6; color: var(--thread-soft); text-wrap: pretty; }
+.facts b { color: var(--thread); font-weight: 600; }
+.foot { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; }
+.btn .pict { stroke-width: 2.2; }
+.built-with { margin: 0; font-size: .88rem; line-height: 1.5; color: var(--thread-soft); }
+
+/* KarbarX, tried by hand: an auto call and the visualizer */
+.demos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin: 0 0 12px; }
+.demo { display: flex; flex-direction: column; gap: 12px; padding: 26px 26px 24px; }
+.demo-h { display: flex; align-items: center; gap: 10px; margin: 0; font-size: .92rem; line-height: 1.4; color: var(--thread-soft); }
+.demo-h .pict { flex: none; width: 26px; height: 26px; color: var(--accent); }
+.say { margin: 2px 0 0; font-family: var(--bangla); font-size: 1.45rem; line-height: 1.5; }
+.say-en { margin: -6px 0 0; font-size: .92rem; color: var(--thread-soft); }
+.keys { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.keys button, .sw button { font: inherit; color: var(--thread); cursor: pointer; background: rgba(0,0,0,.24); border: 1.6px dashed rgba(246,237,211,.6); text-shadow: none; transition: background-color .2s, border-color .2s, color .2s, transform .15s; }
+.keys button { display: grid; justify-items: center; gap: 4px; min-height: 68px; padding: 10px 6px; border-radius: 14px; }
+.keys b { font-family: var(--display); font-size: 1.55rem; line-height: 1; color: var(--accent); }
+.keys span { font-family: var(--bangla); font-size: .86rem; line-height: 1.3; }
+.keys button:hover, .sw button:hover { background: rgba(246,237,211,.12); }
+.keys button:active, .sw button:active { transform: scale(.97); }
+.keys button[aria-pressed="true"] { background: var(--kodom); border: 1.6px solid var(--kodom); color: #2a1a06; }
+.keys button[aria-pressed="true"] b { color: #2a1a06; }
+.heard { margin: 0; min-height: 3.2em; font-size: .95rem; line-height: 1.55; }
+.room { display: block; width: 100%; height: auto; border-radius: 6px; box-shadow: 0 10px 24px -14px rgba(0,0,0,.8); }
+.r-ceil { fill: #F3EBD8; }
+.r-wall { fill: var(--wall, #E7B7AE); transition: fill .45s ease-out; }
+.r-side { fill: color-mix(in srgb, var(--wall, #E7B7AE) 78%, #2a1a06); }
+.r-grid path { stroke: rgba(30,20,10,.38); stroke-width: .7; transition: fill .45s ease-out; }
+.r-seam { fill: none; stroke: rgba(42,26,6,.5); stroke-width: 1.2; stroke-dasharray: 4 3; stroke-linecap: round; }
+.sw { display: flex; flex-wrap: wrap; gap: 8px; }
+.sw button { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 6px 14px 6px 8px; border-radius: 999px; font-size: .86rem; line-height: 1.2; }
+.sw i { flex: none; width: 22px; height: 22px; border-radius: 50%; background: var(--c); box-shadow: inset 0 0 0 1.5px rgba(0,0,0,.28); }
+.sw button[aria-pressed="true"] { border: 1.6px solid var(--kodom); background: rgba(237,192,74,.2); }
+.calc { margin: 0; font-size: .9rem; line-height: 1.55; color: var(--thread-soft); font-variant-numeric: tabular-nums; }
+.intro { display: grid; grid-template-columns: minmax(0, 1fr) 210px; gap: 32px; align-items: start; }
+.screens { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin: 18px 0 14px; }
+.shot { margin: 0; }
+.shot img { display: block; width: 100%; height: auto; border-radius: 6px; background: #F6EDD3; padding: 6px; outline: 1.6px dashed rgba(246,237,211,.7); outline-offset: 5px; box-shadow: 0 16px 30px -16px rgba(0,0,0,.8); }
+.shot figcaption { margin-top: 12px; font-size: .86rem; line-height: 1.45; color: var(--thread-soft); }
+.shot.phone img { aspect-ratio: 480 / 800; object-fit: cover; object-position: top; border-radius: 22px; padding: 7px; }
+.shot.phone figcaption { text-align: center; }
+.demo-note { margin: 0 0 8px; max-width: 70ch; font-size: .9rem; color: var(--thread-soft); }
+.tgroup { margin: 24px 0 12px; font-family: var(--display); font-size: 1.15rem; font-weight: 700; line-height: 1.2; color: var(--kodom); }
+.tgroup:first-of-type { margin-top: 0; }
+.flow.ship { margin-top: 30px; }
+::selection { background: var(--kodom); color: #2a1a06; text-shadow: none; }
+
 @media (max-width: 760px) {
   body { font-size: 16px; }
+  .demos, .facts, .screens, .intro { grid-template-columns: minmax(0, 1fr); }
+  .shot.phone { width: min(240px, 80%); margin: 0 auto 24px; }
+  .demo { padding: 24px 22px 22px; }
+  .say { font-size: 1.25rem; }
+  .chapters { left: 12px; right: 12px; transform: none; }
+  .chapters a { padding: 0 12px; }
   .panel { padding: 40px 30px 34px; }
   .story { grid-template-columns: minmax(0, 1fr); justify-items: center; text-align: center; }
   .timeline, .flow { grid-template-columns: minmax(0, 1fr); gap: 18px; }
@@ -362,7 +472,7 @@ footer svg { width: 44px; height: 40px; display: block; margin: 0 auto 6px; }
   .status { border-radius: 14px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .cloud, .birds, .kite, .sway, .bob, .smoke, .fog i, .status .dot, .scroll-cue::after { animation: none !important; }
+  .cloud, .birds, .sway, .bob, .smoke, .fog i, .status .dot::after, .scroll-cue::after { animation: none !important; }
 }
 </style>
 </head>
@@ -391,19 +501,15 @@ footer svg { width: 44px; height: 40px; display: block; margin: 0 auto 6px; }
 <!-- ───────── living village scene ───────── -->
 <div class="scene" aria-hidden="true">
   <div class="sky"></div>
+  <div class="sky-pan" id="skyPan">
   <div class="stars" id="stars"></div>
   <div class="sun" id="sun"></div>
   <div class="moon" id="moon"></div>
   <div class="clouds" id="clouds"></div>
+  </div>
 
   <svg class="birds" viewBox="0 0 120 40"><path d="M10 20 q8 -8 14 0 q6 -8 14 0"/><path d="M50 10 q6 -6 11 0 q5 -6 11 0"/><path d="M78 26 q7 -7 12 0 q5 -7 12 0"/></svg>
 
-  <svg class="kite" viewBox="0 0 70 160">
-    <path d="M35 4 L62 34 L35 70 L8 34 Z" fill="#E2553A"/>
-    <path d="M35 4 L35 70 M8 34 L62 34" stroke="#F6EDD3" stroke-width="1.4" stroke-dasharray="3 2.5"/>
-    <path d="M35 4 L62 34 L35 70 L8 34 Z" fill="none" stroke="#EDC04A" stroke-width="1.6" stroke-dasharray="4 3"/>
-    <path d="M35 70 q-10 20 4 36 q12 16 -4 50" fill="none" stroke="#F6EDD3" stroke-width="1" opacity=".7"/>
-  </svg>
 
   <!-- far: tree line + paddy, built in JS -->
   <div class="land far" id="far"><svg id="farSvg" viewBox="0 0 1600 260" preserveAspectRatio="xMidYMax slice"></svg></div>
@@ -549,6 +655,7 @@ footer svg { width: 44px; height: 40px; display: block; margin: 0 auto 6px; }
     </svg>
   </div>
 
+  <canvas id="world"></canvas>
   <div class="fog" id="fog"><i></i><i></i><i></i></div>
   <canvas id="fx"></canvas>
   <div class="flash" id="flash"></div>
@@ -575,11 +682,43 @@ footer svg { width: 44px; height: 40px; display: block; margin: 0 auto 6px; }
   <symbol id="p-bricks" viewBox="0 0 32 32"><path d="M3 9 H29 V27 H3 Z M3 15 H29 M3 21 H29 M11 9 V15 M21 9 V15 M7 15 V21 M16 15 V21 M25 15 V21 M11 21 V27 M21 21 V27"/><path d="M8 5 H24" stroke-dasharray="2 3"/></symbol>
   <symbol id="p-mail" viewBox="0 0 32 32"><rect x="4" y="7" width="24" height="18" rx="2"/><path d="M4 9 L16 18 L28 9"/></symbol>
   <symbol id="p-phone" viewBox="0 0 32 32"><path d="M9 4 H13 L15 10 L12 12 q2 5 8 8 L22 17 L28 19 V23 q0 4 -4 4 C14 27 5 18 5 8 q0 -4 4 -4 Z"/></symbol>
+  <symbol id="p-hq" viewBox="0 0 32 32"><path d="M5 28 V13 L16 6 L27 13 V28 Z"/><path d="M12 28 V20 H20 V28"/><path d="M16 6 V2 H22 L20.5 4 L22 6 H16"/><path d="M3 28 H29"/></symbol>
+  <symbol id="p-map" viewBox="0 0 32 32"><path d="M4 8 L11 5 L21 9 L28 6 V24 L21 27 L11 23 L4 26 Z"/><path d="M11 5 V23 M21 9 V27"/></symbol>
+  <symbol id="p-rider" viewBox="0 0 32 32"><circle cx="7.5" cy="22" r="4.5"/><circle cx="24.5" cy="22" r="4.5"/><path d="M7.5 22 L12 13 H20 L24.5 22 M12 13 L16 22 H7.5 M18 8 H22 L20 13"/></symbol>
+  <symbol id="p-qr" viewBox="0 0 32 32"><rect x="5" y="5" width="9" height="9" rx="1"/><rect x="18" y="5" width="9" height="9" rx="1"/><rect x="5" y="18" width="9" height="9" rx="1"/><path d="M18 18 H21 V21 M24 18 H27 M18 24 V27 H21 M24 22 V27 H27 V24 M8.5 8.5 h2 M21.5 8.5 h2 M8.5 21.5 h2"/></symbol>
+  <symbol id="p-box" viewBox="0 0 32 32"><path d="M5 10 L16 5 L27 10 V22 L16 27 L5 22 Z"/><path d="M5 10 L16 15 L27 10 M16 15 V27 M10.5 7.5 L21.5 12.5"/></symbol>
+  <symbol id="p-gps" viewBox="0 0 32 32"><circle cx="16" cy="16" r="9"/><circle cx="16" cy="16" r="3"/><path d="M16 2 V7 M16 25 V30 M2 16 H7 M25 16 H30"/></symbol>
+  <symbol id="p-shield" viewBox="0 0 32 32"><path d="M16 4 L27 8 V15 C27 22 22 26 16 28 C10 26 5 22 5 15 V8 Z"/><path d="M11 16 L15 20 L21 12"/></symbol>
+  <symbol id="p-call" viewBox="0 0 32 32"><path d="M8 5 H12 L14 11 L11 13 q2 5 8 8 L21 18 L27 20 V24 q0 3 -3 3 C14 27 5 18 5 8 q0 -3 3 -3 Z"/><path d="M19 4 q6 1 8 8 M18 9 q3 1 4 4"/></symbol>
+  <symbol id="p-gauge" viewBox="0 0 32 32"><path d="M4 23 a12 12 0 0 1 24 0"/><path d="M16 23 L22 14"/><circle cx="16" cy="23" r="2"/><path d="M7 23 H9 M23 23 H25 M16 11 V13 M9 15 l1.5 1.5 M23 15 l-1.5 1.5"/></symbol>
+  <symbol id="p-cube" viewBox="0 0 32 32"><path d="M4 10 L16 4 L28 10 V22 L16 28 L4 22 Z"/><path d="M4 10 L16 16 L28 10 M16 16 V28"/><path d="M8 15 L12 17 M8 19.5 L12 21.5 M20 17 L24 15 M20 21.5 L24 19.5 M10 7 L22 13"/></symbol>
+  <symbol id="p-store" viewBox="0 0 32 32"><path d="M4 12 L6 5 H26 L28 12 Z"/><path d="M6 12 V27 H26 V12"/><circle cx="16" cy="20" r="4.5"/><path d="M11.5 20 H20.5 M16 15.5 q-2.6 4.5 0 9 q2.6 -4.5 0 -9"/></symbol>
+  <symbol id="p-ask" viewBox="0 0 32 32"><path d="M5 7 H27 V21 H14 L8 26 V21 H5 Z"/><path d="M10 12 H22 M10 16 H18"/></symbol>
+  <symbol id="p-offline" viewBox="0 0 32 32"><path d="M9 24 H23 a5 5 0 0 0 0 -10 a7 7 0 0 0 -13 -1 a5.5 5.5 0 0 0 -1 11 Z"/><path d="M5 5 L27 27"/></symbol>
+  <symbol id="p-lock" viewBox="0 0 32 32"><rect x="7" y="14" width="18" height="13" rx="2"/><path d="M11 14 V10 a5 5 0 0 1 10 0 V14 M16 19 V22"/></symbol>
+  <symbol id="p-mobile" viewBox="0 0 32 32"><rect x="9.5" y="3" width="13" height="26" rx="2.5"/><path d="M14 6.5 H18 M14.5 25 H17.5"/></symbol>
+  <symbol id="p-out" viewBox="0 0 32 32"><path d="M14 7 H7 V25 H25 V18"/><path d="M19 7 H25 V13 M25 7 L14 18"/></symbol>
   <symbol id="p-pin" viewBox="0 0 32 32"><path d="M16 29 C9 20 7 16 7 12 a9 9 0 0 1 18 0 c0 4 -2 8 -9 17 Z"/><circle cx="16" cy="12" r="3"/></symbol>
 </svg>
 
+<nav class="chapters" id="chapters" aria-label="Chapters">
+  <ol>
+    <li><a href="#top">Home</a></li>
+    <li><a href="#story">Story</a></li>
+    <li><a href="#guptodhan">Guptodhan</a></li>
+    <li><a href="#karbarx">KarbarX</a></li>
+    <li><a href="#srijonshil">Srijonshil</a></li>
+    <li><a href="#built">More</a></li>
+    <li><a href="#work">Work</a></li>
+    <li><a href="#tools">Tools</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li class="mode" hidden><button type="button" id="viewBtn">Plain view</button></li>
+  </ol>
+</nav>
+
 <div class="page">
   <header class="hero">
+   <div class="s3 narrow" id="top">
     <div class="panel">
       <p class="status" lang="bn"><span class="dot"></span><span id="statusText">শরীয়তপুর</span></p>
       <h1 class="vh">Shamim Reza</h1>
@@ -602,25 +741,29 @@ footer svg { width: 44px; height: 40px; display: block; margin: 0 auto 6px; }
           </g>
         </g>
       </svg>
-      <p class="tagline">Business software from twenty years behind the shop counter.</p>
-      <p class="tagline-bn" lang="bn">দোকানের কাউন্টার থেকে ব্যবসার সফটওয়্যার।</p>
+      <p class="tagline">I built a bazaar franchise for every upazila, and an ERP that phones customers for you.</p>
+      <p class="tagline-bn" lang="bn">বিশ বছর দোকানের কাউন্টারে, এখন গ্রামের জন্য সফটওয়্যার।</p>
       <div class="ctas">
-        <a class="btn solid" href="#built">See my work</a>
+        <a class="btn solid" href="#guptodhan">See my work</a>
         <a class="btn wa" href="https://wa.me/8801970598449" target="_blank" rel="noopener"><span class="bi" style="--i:url(icons/whatsapp.svg)"></span>WhatsApp</a>
         <a class="btn ghost" href="https://www.linkedin.com/in/shamimsk/" target="_blank" rel="noopener"><span class="bi" style="--i:url(icons/linkedin.svg)"></span>LinkedIn</a>
       </div>
       <ul class="stack" aria-label="Main tools">
         <li title="Laravel"><span class="bi" style="--i:url(icons/laravel.svg)"></span><span class="vh">Laravel</span></li>
-        <li title="AdminLTE"><svg class="pict" style="width:26px;height:26px"><use href="#p-admin"/></svg><span class="vh">AdminLTE</span></li>
+        <li title="PHP"><span class="bi" style="--i:url(icons/php.svg)"></span><span class="vh">PHP</span></li>
+        <li title="Tailwind CSS"><span class="bi" style="--i:url(icons/tailwindcss.svg)"></span><span class="vh">Tailwind CSS</span></li>
+        <li title="Alpine.js"><span class="bi" style="--i:url(icons/alpinedotjs.svg)"></span><span class="vh">Alpine.js</span></li>
         <li title="MySQL"><span class="bi" style="--i:url(icons/mysql.svg)"></span><span class="vh">MySQL</span></li>
         <li title="Cloudflare"><span class="bi" style="--i:url(icons/cloudflare.svg)"></span><span class="vh">Cloudflare</span></li>
         <li title="Claude"><span class="bi" style="--i:url(icons/claude.svg)"></span><span class="vh">Claude</span></li>
       </ul>
-      <p class="scroll-cue" lang="bn">নিচে নামুন, গ্রামটা ঘুরে দেখুন</p>
+      <p class="scroll-cue" lang="bn">স্ক্রল করুন, কাঁথার পথে ঘুরে আসুন</p>
     </div>
+   </div>
   </header>
 
   <main class="wrap">
+    <div class="s3" id="story">
     <section class="panel" aria-labelledby="h-story">
       <div class="eyebrow"><h2 class="stitch-h" id="h-story">My story</h2><p class="bn" lang="bn">আমার গল্প</p></div>
       <div class="story">
@@ -635,16 +778,139 @@ footer svg { width: 44px; height: 40px; display: block; margin: 0 auto 6px; }
         <li><span class="node kantha k-teal"><svg class="pict"><use href="#p-code"/></svg></span><b>Now</b><span>Software for traders</span></li>
       </ol>
     </section>
+    </div>
 
-    <section class="panel" id="built" aria-labelledby="h-built">
-      <div class="eyebrow"><h2 class="stitch-h" id="h-built">What I have built</h2><p class="bn" lang="bn">যা বানিয়েছি</p></div>
+    <div class="s3" id="guptodhan">
+    <section class="panel feature" aria-labelledby="h-gd">
+      <div class="eyebrow"><h2 class="stitch-h" id="h-gd">Guptodhan</h2><p class="bn" lang="bn">গুপ্তধন · উপজেলার অনলাইন বাজার</p></div>
+      <div class="intro">
+      <div>
+      <p class="lead">A town bazaar on every phone, and a franchise for every upazila.</p>
+      <div class="prose">
+        <p>Online shopping in Bangladesh stops at the big cities. Upazila towns have shops, smartphones and cash, but nobody delivering between them on the same day. Guptodhan lists a town&rsquo;s own shops at their own prices. Buyers order from their phone, the goods arrive the same day, they pay cash at the door, and every shop is paid weekly.</p>
+        <p>Then I made the whole thing sellable. Each upazila is its own territory, run by a local owner on one app, one brand and one ledger. HQ sees every taka. The franchisee brings what Dhaka cannot: local trust. I had not seen anyone build this for our upazilas, so I built it from the ground up: the platform, the money rules, the franchise and the shopkeeper&rsquo;s phone panel.</p>
+      </div>
+      </div>
+      <figure class="shot phone">
+        <img src="img/gd-home.webp" width="480" height="800" loading="lazy" decoding="async" alt="Guptodhan's home screen on a phone: search in Bangla, grocery categories and today's offers from shops in Palong">
+        <figcaption>Live today in Palong, Shariatpur</figcaption>
+      </figure>
+      </div>
+      <ol class="flow chain" style="--n:4" aria-label="How the franchise is layered">
+        <li><span class="tile kantha k-indigo"><svg class="pict"><use href="#p-hq"/></svg></span><b>HQ</b><span>App, brand, ledger</span></li>
+        <li><span class="tile kantha k-madder"><svg class="pict"><use href="#p-map"/></svg></span><b>Upazila franchise</b><span>Local owner, riders, counter</span></li>
+        <li><span class="tile kantha k-turmeric"><svg class="pict"><use href="#p-shop"/></svg></span><b>Town shops</b><span>Own stock, own prices</span></li>
+        <li><span class="tile kantha k-leaf"><svg class="pict"><use href="#p-cart"/></svg></span><b>Buyers</b><span>Same day, cash on delivery</span></li>
+      </ol>
+      <ul class="facts">
+        <li><svg class="pict" aria-hidden="true"><use href="#p-shield"/></svg><p><b>One codebase, walled territories.</b> Every upazila is a tenant. Each one sees only its own shops, riders and money, and every feature is tested against a neighbouring territory.</p></li>
+        <li><svg class="pict" aria-hidden="true"><use href="#p-ledger"/></svg><p><b>A double-entry ledger in paisa.</b> History is never edited. A mistake gets a reversing entry, so the books always add up.</p></li>
+        <li><svg class="pict" aria-hidden="true"><use href="#p-rider"/></svg><p><b>Works with no riders at all.</b> A shop can deliver its own orders or hand them over at the counter. A territory can start tomorrow.</p></li>
+        <li><svg class="pict" aria-hidden="true"><use href="#p-box"/></svg><p><b>Delivery priced by distance and size,</b> never by the price of the goods. One trip, one fee.</p></li>
+        <li><svg class="pict" aria-hidden="true"><use href="#p-qr"/></svg><p><b>A stand on every counter.</b> Scan the QR code or tap a phone on the NFC tag, and that shop opens.</p></li>
+        <li><svg class="pict" aria-hidden="true"><use href="#p-gps"/></svg><p><b>All 64 districts and their upazilas.</b> One tap finds the nearest by GPS, and the location is never stored.</p></li>
+      </ul>
+      <div class="foot">
+        <a class="btn solid" href="https://guptodhan.com" target="_blank" rel="noopener">guptodhan.com<svg class="pict" aria-hidden="true"><use href="#p-out"/></svg></a>
+        <p class="built-with">Laravel 13 · Blade · Tailwind CSS 4 · Alpine.js · PWA · Pest</p>
+      </div>
+    </section>
+    </div>
+
+    <div class="s3" id="karbarx">
+    <section class="panel feature" aria-labelledby="h-kx">
+      <div class="eyebrow"><h2 class="stitch-h" id="h-kx">KarbarX</h2><p class="bn" lang="bn">কারবার · যে ERP নিজেই ফোন করে</p></div>
+      <p class="lead">The shop software that picks up the phone.</p>
+      <div class="prose">
+        <p>KarbarX is ERP, POS and accounting for Bangladeshi shops, written from the far side of a tiles counter. It keeps the memo, the stock, the dues and the staff. Then it does the jobs a shop owner never has time for: it calls customers who owe money, answers the owner&rsquo;s questions about his own business, and shows a buyer their floor before they buy a single box.</p>
+      </div>
+      <div class="demos">
+        <div class="demo kantha k-indigo" id="callDemo">
+          <p class="demo-h"><svg class="pict" aria-hidden="true"><use href="#p-call"/></svg>Due 12 days. KarbarX calls from the shop&rsquo;s own number.</p>
+          <p class="say" lang="bn">&ldquo;আপনার ৳১২,৪০০ বাকি আছে। কবে দেবেন?&rdquo;</p>
+          <p class="say-en">&ldquo;You owe ৳12,400. When will you pay?&rdquo;</p>
+          <div class="keys" role="group" aria-label="Answer as the customer">
+            <button type="button" data-k="1" aria-pressed="false"><b>1</b><span lang="bn">আজ</span></button>
+            <button type="button" data-k="2" aria-pressed="false"><b>2</b><span lang="bn">৩ দিনে</span></button>
+            <button type="button" data-k="3" aria-pressed="false"><b>3</b><span lang="bn">পরের সপ্তাহে</span></button>
+          </div>
+          <p class="heard" aria-live="polite">Press a key, the way his customer would.</p>
+        </div>
+        <div class="demo kantha k-madder" id="vizDemo">
+          <p class="demo-h"><svg class="pict" aria-hidden="true"><use href="#p-cube"/></svg>Tile and paint visualizer</p>
+          <svg class="room" viewBox="0 0 300 190" role="img" aria-label="A room with the chosen floor tile and wall paint">
+            <path class="r-ceil" d="M0 0 H300 L230 22 H70 Z"/>
+            <path class="r-wall" d="M70 22 H230 V112 H70 Z"/>
+            <path class="r-wall r-side" d="M0 0 L70 22 V112 L0 190 Z"/>
+            <path class="r-wall r-side" d="M300 0 L230 22 V112 L300 190 Z"/>
+            <path class="r-floor" d="M70 112 H230 L300 190 H0 Z"/>
+            <g class="r-grid"></g>
+            <path class="r-seam" d="M70 22 H230 V112 H70 Z M0 0 L70 22 M300 0 L230 22 M70 112 L0 190 M230 112 L300 190"/>
+          </svg>
+          <div class="sw" role="group" aria-label="Floor tile">
+            <button type="button" data-tile="0" aria-pressed="true"><i style="--c:#E9E1CF"></i>Marble 24&times;24</button>
+            <button type="button" data-tile="1" aria-pressed="false"><i style="--c:#B8683F"></i>Terracotta 12&times;24</button>
+            <button type="button" data-tile="2" aria-pressed="false"><i style="--c:#56616B"></i>Slate 12&times;12</button>
+          </div>
+          <div class="sw" role="group" aria-label="Wall paint">
+            <button type="button" data-paint="0" aria-pressed="true"><i style="--c:#E7B7AE"></i><span lang="bn">শাপলা</span></button>
+            <button type="button" data-paint="1" aria-pressed="false"><i style="--c:#EEE4CC"></i><span lang="bn">কাশফুল</span></button>
+            <button type="button" data-paint="2" aria-pressed="false"><i style="--c:#9DBB7E"></i><span lang="bn">ধানক্ষেত</span></button>
+          </div>
+          <p class="calc" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="screens">
+        <figure class="shot">
+          <img src="img/kx-decision.webp" width="960" height="542" loading="lazy" decoding="async" alt="KarbarX Decision Center: a shop scored 84 out of 100, with suggested actions such as calling five regular buyers who are due to reorder">
+          <figcaption>A real shop, scored 84 out of 100, with what to do today. Names changed.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="img/kx-invoice.webp" width="960" height="685" loading="lazy" decoding="async" alt="KarbarX memo for a tiles order: square feet turned into boxes and pieces, with light, deep and deco tiles on separate lines">
+          <figcaption>The memo at the counter: square feet become boxes and pieces by themselves.</figcaption>
+        </figure>
+      </div>
+      <p class="demo-note">The demos above are a small taste. The real visualizer is 3D, with the shop&rsquo;s own tiles and Berger shades, and it can measure the room with a phone camera.</p>
+      <ul class="facts">
+        <li><svg class="pict" aria-hidden="true"><use href="#p-call"/></svg><p><b>Auto calls in Bangla.</b> For dues, deliveries, repairs and instalments, from the shop&rsquo;s own number. The customer presses a key and the answer lands on the books.</p></li>
+        <li><svg class="pict" aria-hidden="true"><use href="#p-ask"/></svg><p><b>An owner&rsquo;s phone line.</b> Call in and ask how the business is doing. Who owes what, what sold, what is low: the answer comes from the shop&rsquo;s own books, in Bangla.</p></li>
+        <li><svg class="pict" aria-hidden="true"><use href="#p-gauge"/></svg><p><b>The business, scored out of 100.</b> Sales, margin, collection, cash, stock and staff, with the few things worth fixing tomorrow.</p></li>
+        <li><svg class="pict" aria-hidden="true"><use href="#p-cube"/></svg><p><b>3D tiles and paint.</b> Lay the tiles and shades in a 3D room. Boxes and litres are worked out before the memo is written.</p></li>
+        <li><svg class="pict" aria-hidden="true"><use href="#p-store"/></svg><p><b>An online shop that runs itself.</b> Stock in the ERP becomes a web shop on its own, and every order comes back into the same books.</p></li>
+        <li><svg class="pict" aria-hidden="true"><use href="#p-handshake"/></svg><p><b>A payment score on every customer.</b> Shown on the memo, before the goods leave on credit.</p></li>
+      </ul>
+      <div class="foot">
+        <a class="btn solid" href="https://karbarx.com" target="_blank" rel="noopener">karbarx.com<svg class="pict" aria-hidden="true"><use href="#p-out"/></svg></a>
+        <p class="built-with">Laravel · Blade · AdminLTE · MySQL replica · Cloudflare</p>
+      </div>
+    </section>
+    </div>
+
+    <div class="s3" id="srijonshil">
+    <section class="panel feature" aria-labelledby="h-sj">
+      <div class="eyebrow"><h2 class="stitch-h" id="h-sj">Srijonshil</h2><p class="bn" lang="bn">সৃজনশীল · গ্রামের এনজিও</p></div>
+      <p class="lead">He can barely read or write. He runs an NGO from his phone.</p>
+      <div class="prose">
+        <p>Srijonshil is a small savings and loan NGO in a village. The man who runs it day to day had little schooling. Now he walks from house to house with his phone, takes his neighbours&rsquo; savings and instalments, and every taka is on the books before he reaches the next door. He helps the village, and he earns his own living doing it.</p>
+        <p>The software is built around him, not around an office.</p>
+      </div>
+      <ul class="facts">
+        <li><svg class="pict" aria-hidden="true"><use href="#p-mobile"/></svg><p><b>Bangla, on a cheap Android phone.</b> It installs like an app, and the field worker sees only the families assigned to him and today&rsquo;s round.</p></li>
+        <li><svg class="pict" aria-hidden="true"><use href="#p-offline"/></svg><p><b>No signal, no problem.</b> A collection taken offline is saved, and it posts once when the network comes back. Never twice.</p></li>
+        <li><svg class="pict" aria-hidden="true"><use href="#p-handshake"/></svg><p><b>It records the agreement and nothing else.</b> What was agreed and what was paid. The software never calculates interest.</p></li>
+        <li><svg class="pict" aria-hidden="true"><use href="#p-lock"/></svg><p><b>Nothing is ever deleted.</b> A wrong entry is reversed, not rubbed out, so the village can trust the numbers.</p></li>
+      </ul>
+      <div class="foot">
+        <a class="btn solid" href="https://srijonshil.karbarx.com" target="_blank" rel="noopener">srijonshil.karbarx.com<svg class="pict" aria-hidden="true"><use href="#p-out"/></svg></a>
+        <p class="built-with">Laravel 13 · AdminLTE 4 · Bootstrap 5 · PWA · offline sync</p>
+      </div>
+    </section>
+    </div>
+
+    <div class="s3" id="built">
+    <section class="panel" aria-labelledby="h-built">
+      <div class="eyebrow"><h2 class="stitch-h" id="h-built">More I have built</h2><p class="bn" lang="bn">আরও যা বানিয়েছি</p></div>
       <div class="cards">
-        <article class="card kantha k-indigo">
-          <svg class="pict" aria-hidden="true"><use href="#p-ledger"/></svg>
-          <h3>KarbarX <span lang="bn">কারবার</span></h3>
-          <p>ERP for small shops.</p>
-          <a href="https://karbarx.com" target="_blank" rel="noopener">karbarx.com</a>
-        </article>
         <article class="card kantha k-turmeric">
           <svg class="pict" aria-hidden="true"><use href="#p-bricks"/></svg>
           <h3>NirmanX <span lang="bn">নির্মাণ</span></h3>
@@ -665,63 +931,89 @@ footer svg { width: 44px; height: 40px; display: block; margin: 0 auto 6px; }
           <h3>KhabarX <span lang="bn">খাবার</span></h3>
           <p>Home-cooked meal subscriptions.</p>
         </article>
-        <article class="card kantha k-teal">
-          <svg class="pict" aria-hidden="true"><use href="#p-people"/></svg>
-          <h3>Srijonshil <span lang="bn">সৃজনশীল</span></h3>
-          <p>Management for small NGOs.</p>
-          <a href="https://srijonshil.karbarx.com" target="_blank" rel="noopener">srijonshil.karbarx.com</a>
-        </article>
         <article class="card kantha k-indigo">
           <svg class="pict" aria-hidden="true"><use href="#p-school"/></svg>
           <h3>School LMS</h3>
           <p>School management and learning.</p>
           <span class="note">Ready to launch</span>
         </article>
+        <article class="card kantha k-teal">
+          <svg class="pict" aria-hidden="true"><use href="#p-server"/></svg>
+          <h3>KarbarX Ops</h3>
+          <p>My own fleet dashboard: replication, backups and certificates, with Telegram alerts.</p>
+        </article>
       </div>
     </section>
+    </div>
 
+    <div class="s3" id="work">
     <section class="panel" aria-labelledby="h-ship">
-      <div class="eyebrow"><h2 class="stitch-h" id="h-ship">How I ship</h2><p class="bn" lang="bn">সার্ভার ও ডিপ্লয়</p></div>
-      <ol class="flow">
-        <li><span class="tile kantha k-plum"><span class="bi" style="--i:url(icons/claude.svg)"></span></span><b>Claude</b><span>Pair coding</span></li>
-        <li><span class="tile kantha k-madder"><span class="bi" style="--i:url(icons/laravel.svg)"></span><svg class="pict" style="width:24px;height:24px"><use href="#p-admin"/></svg></span><b>Laravel</b><span>Blade + AdminLTE</span></li>
-        <li><span class="tile kantha k-indigo"><span class="bi" style="--i:url(icons/git.svg)"></span></span><b>Git</b><span>Every change</span></li>
-        <li><span class="tile kantha k-turmeric"><span class="bi" style="--i:url(icons/cloudflare.svg)"></span></span><b>Cloudflare</b><span>DNS, SSL, cache</span></li>
-        <li><span class="tile kantha k-teal"><span class="repl"><svg class="pict"><use href="#p-server"/></svg><svg class="pict" style="width:16px;height:16px"><use href="#p-sync"/></svg><svg class="pict"><use href="#p-server"/></svg></span></span><b>2 VPS</b><span>MySQL replica</span></li>
-      </ol>
-    </section>
-
-    <section class="panel" aria-labelledby="h-work">
-      <div class="eyebrow"><h2 class="stitch-h" id="h-work">How I work</h2><p class="bn" lang="bn">কাজের ধরন</p></div>
+      <div class="eyebrow"><h2 class="stitch-h" id="h-ship">How I work</h2><p class="bn" lang="bn">কাজের ধরন ও ডিপ্লয়</p></div>
       <ul class="trio">
         <li class="kantha k-madder"><svg class="pict" aria-hidden="true"><use href="#p-shop"/></svg><b>Shop floor first</b></li>
         <li class="kantha k-indigo"><svg class="pict" aria-hidden="true"><use href="#p-handshake"/></svg><b>Built for real traders</b></li>
         <li class="kantha k-leaf"><svg class="pict" aria-hidden="true"><use href="#p-steps"/></svg><b>One small change at a time</b></li>
       </ul>
+      <ol class="flow ship">
+        <li><span class="tile kantha k-plum"><span class="bi" style="--i:url(icons/claude.svg)"></span></span><b>Claude Code</b><span>Plan, then pair</span></li>
+        <li><span class="tile kantha k-madder"><span class="bi" style="--i:url(icons/laravel.svg)"></span></span><b>Laravel 13</b><span>Blade, Tailwind, Alpine</span></li>
+        <li><span class="tile kantha k-indigo"><span class="bi" style="--i:url(icons/git.svg)"></span></span><b>Tested</b><span>Pest, Larastan, Pint, Git</span></li>
+        <li><span class="tile kantha k-turmeric"><span class="bi" style="--i:url(icons/cloudflare.svg)"></span></span><b>Cloudflare</b><span>DNS, SSL, cache</span></li>
+        <li><span class="tile kantha k-teal"><span class="repl"><svg class="pict"><use href="#p-server"/></svg><svg class="pict" style="width:16px;height:16px"><use href="#p-sync"/></svg><svg class="pict"><use href="#p-server"/></svg></span></span><b>2 VPS</b><span>MySQL replica, watched</span></li>
+      </ol>
     </section>
+    </div>
 
+    <div class="s3" id="tools">
     <section class="panel" aria-labelledby="h-skills">
-      <div class="eyebrow"><h2 class="stitch-h" id="h-skills">Tools</h2><p class="bn" lang="bn">দক্ষতা</p></div>
+      <div class="eyebrow"><h2 class="stitch-h" id="h-skills">Tools</h2><p class="bn" lang="bn">যা দিয়ে বানাই</p></div>
+      <h3 class="tgroup">Build</h3>
       <ul class="tools">
-        <li class="kantha k-madder"><span class="bi" style="--i:url(icons/laravel.svg)"></span>Laravel</li>
+        <li class="kantha k-madder"><span class="bi" style="--i:url(icons/laravel.svg)"></span>Laravel 13</li>
+        <li class="kantha k-indigo"><span class="bi" style="--i:url(icons/php.svg)"></span>PHP 8.5</li>
         <li class="kantha k-plum"><span class="blade" aria-hidden="true">{{ }}</span>Blade</li>
-        <li class="kantha k-indigo"><svg class="pict" aria-hidden="true"><use href="#p-admin"/></svg>AdminLTE</li>
-        <li class="kantha k-teal"><span class="bi" style="--i:url(icons/bootstrap.svg)"></span>Bootstrap</li>
-        <li class="kantha k-leaf"><span class="bi" style="--i:url(icons/mysql.svg)"></span>MySQL</li>
-        <li class="kantha k-turmeric"><span class="bi" style="--i:url(icons/git.svg)"></span>Git</li>
-        <li class="kantha k-indigo"><span class="bi" style="--i:url(icons/github.svg)"></span>GitHub</li>
+        <li class="kantha k-teal"><span class="bi" style="--i:url(icons/tailwindcss.svg)"></span>Tailwind CSS 4</li>
+        <li class="kantha k-leaf"><span class="bi" style="--i:url(icons/alpinedotjs.svg)"></span>Alpine.js</li>
+        <li class="kantha k-turmeric"><span class="bi" style="--i:url(icons/vite.svg)"></span>Vite</li>
+        <li class="kantha k-indigo"><svg class="pict" aria-hidden="true"><use href="#p-admin"/></svg>AdminLTE 4</li>
+        <li class="kantha k-plum"><span class="bi" style="--i:url(icons/bootstrap.svg)"></span>Bootstrap 5</li>
+        <li class="kantha k-madder"><span class="bi" style="--i:url(icons/threedotjs.svg)"></span>Three.js</li>
+        <li class="kantha k-leaf"><svg class="pict" aria-hidden="true"><use href="#p-mobile"/></svg>PWA</li>
+      </ul>
+      <h3 class="tgroup">Data and checks</h3>
+      <ul class="tools">
+        <li class="kantha k-leaf"><span class="bi" style="--i:url(icons/mysql.svg)"></span>MySQL 8</li>
+        <li class="kantha k-plum"><span class="bi" style="--i:url(icons/redis.svg)"></span>Redis</li>
+        <li class="kantha k-teal"><svg class="pict" aria-hidden="true"><use href="#p-ledger"/></svg>Ledgers</li>
+        <li class="kantha k-madder"><svg class="pict" aria-hidden="true"><use href="#p-shield"/></svg>Pest &amp; Larastan</li>
+        <li class="kantha k-indigo"><span class="bi" style="--i:url(icons/sentry.svg)"></span>Sentry</li>
+      </ul>
+      <h3 class="tgroup">Run</h3>
+      <ul class="tools">
         <li class="kantha k-madder"><span class="bi" style="--i:url(icons/ubuntu.svg)"></span>Ubuntu</li>
         <li class="kantha k-leaf"><span class="bi" style="--i:url(icons/nginx.svg)"></span>Nginx</li>
-        <li class="kantha k-plum"><span class="bi" style="--i:url(icons/redis.svg)"></span>Redis</li>
         <li class="kantha k-turmeric"><span class="bi" style="--i:url(icons/cloudflare.svg)"></span>Cloudflare</li>
-        <li class="kantha k-teal"><span class="bi" style="--i:url(icons/claude.svg)"></span>Claude</li>
+        <li class="kantha k-indigo"><span class="bi" style="--i:url(icons/github.svg)"></span>GitHub</li>
+        <li class="kantha k-teal"><span class="bi" style="--i:url(icons/claude.svg)"></span>Claude Code</li>
+      </ul>
+      <h3 class="tgroup">From the counter</h3>
+      <ul class="tools">
         <li class="kantha k-madder"><svg class="pict" aria-hidden="true"><use href="#p-shop"/></svg>Shop operations</li>
         <li class="kantha k-indigo"><svg class="pict" aria-hidden="true"><use href="#p-handshake"/></svg>Suppliers &amp; clients</li>
+        <li class="kantha k-turmeric"><svg class="pict" aria-hidden="true"><use href="#p-tiles"/></svg>Tiles &amp; sanitary</li>
+        <li class="kantha k-plum"><svg class="pict" aria-hidden="true"><use href="#p-taka"/></svg>Credit &amp; collection</li>
       </ul>
     </section>
+    </div>
 
+    <div class="s3" id="contact">
     <section class="panel" aria-labelledby="h-contact">
       <div class="eyebrow"><h2 class="stitch-h" id="h-contact">Contact</h2><p class="bn" lang="bn">যোগাযোগ</p></div>
+      <p class="lead">Tell me the dream. I will shape it into software.</p>
+      <p class="lead-bn" lang="bn">আপনার স্বপ্নের কথা বলুন, আমি সফটওয়্যারে তার রূপ দেব।</p>
+      <div class="prose">
+        <p>I listen the way I learned at the counter: what you sell, who owes you, what keeps you awake at night. Then I build software that works the way you already work. A shop, a franchise, an NGO in a village: if you can tell me about it over tea, I can build it.</p>
+      </div>
       <div class="contact">
         <div class="ctas-l">
           <a class="btn wa" href="https://wa.me/8801970598449" target="_blank" rel="noopener"><span class="bi" style="--i:url(icons/whatsapp.svg)"></span>Chat on WhatsApp</a>
@@ -732,12 +1024,43 @@ footer svg { width: 44px; height: 40px; display: block; margin: 0 auto 6px; }
         <p><svg class="pict" aria-hidden="true"><use href="#p-pin"/></svg>Shariatpur, Bangladesh</p>
       </div>
     </section>
-
     <footer>
       <svg viewBox="0 0 44 40" aria-hidden="true"><path d="M22 37 C 6 27, 1 17, 6 10 C 11 3, 20 5, 22 12 C 24 5, 33 3, 38 10 C 43 17, 38 27, 22 37Z" fill="none" stroke="#F6EDD3" stroke-width="1.6" stroke-dasharray="3.5 3" stroke-linecap="round" stroke-linejoin="round"/></svg>
       Stitched with care, Shariatpur
     </footer>
+    </div>
   </main>
+</div>
+
+<div class="art" aria-hidden="true">
+  <svg id="artWoman" xmlns="http://www.w3.org/2000/svg" width="250" height="292" viewBox="0 0 250 292">
+        <ellipse cx="124" cy="276" rx="104" ry="10" fill="#000" opacity=".22"/>
+        <path d="M30 274 Q26 230 70 216 Q122 200 172 214 Q214 226 218 274 Z" fill="#B3322A"/>
+        <path d="M34 266 Q124 252 214 266" fill="none" stroke="#EDC04A" stroke-width="2.4" stroke-dasharray="5 4" stroke-linecap="round"/>
+        <path d="M80 216 Q70 162 90 122 Q102 106 120 108 Q140 112 142 142 Q148 182 152 216 Z" fill="#22305E"/>
+        <path d="M86 64 Q98 34 126 40 Q150 50 142 86 Q152 124 164 216 L150 216 Q140 142 122 106 Q100 94 86 64 Z" fill="#8E2420"/>
+        <path d="M142 86 Q152 124 164 216" fill="none" stroke="#EDC04A" stroke-width="2.2" stroke-dasharray="4 3" stroke-linecap="round"/>
+        <path d="M112 112 Q102 170 152 198" fill="none" stroke="#7d4f32" stroke-width="11" stroke-linecap="round"/>
+        <circle cx="126" cy="72" r="20" fill="#9a6440"/>
+        <path d="M144 68 l5 5 l-5 2" fill="#9a6440"/>
+        <path d="M102 76 Q100 42 128 42 Q148 44 150 62 Q136 52 120 56 Q110 62 110 84 Z" fill="#8E2420"/>
+        <path d="M102 76 Q100 42 128 42 Q148 44 150 62" fill="none" stroke="#EDC04A" stroke-width="2" stroke-dasharray="3 3" stroke-linecap="round"/>
+        <path d="M133 70 q4 -2 7 0" fill="none" stroke="#1b110c" stroke-width="1.8" stroke-linecap="round"/>
+        <circle cx="142" cy="60" r="2.2" fill="#E2553A"/>
+        <circle cx="146" cy="77" r="2.4" fill="none" stroke="#EDC04A" stroke-width="1.4"/>
+        <path d="M130 114 Q160 132 172 162 Q196 172 218 166" fill="none" stroke="#9a6440" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M128 112 Q150 122 160 140" fill="none" stroke="#22305E" stroke-width="13" stroke-linecap="round"/>
+        <circle cx="222" cy="165" r="7" fill="#9a6440"/>
+        <path d="M222 162 L246 146" stroke="#d6dde3" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M246 146 Q226 120 196 140" fill="none" stroke="#E2553A" stroke-width="1.4"/>
+      </svg>
+      <svg id="artBasket" xmlns="http://www.w3.org/2000/svg" width="124" height="84" viewBox="0 0 124 84">
+        <circle cx="38" cy="30" r="13" fill="#E2553A"/><circle cx="62" cy="24" r="13" fill="#EDC04A"/><circle cx="86" cy="32" r="13" fill="#8EC9E8"/>
+        <path d="M38 30 m-8 0 h16 M62 24 m-8 0 h16 M86 32 m-8 0 h16" stroke="rgba(0,0,0,.25)" stroke-width="1.4"/>
+        <path d="M6 40 H118 Q112 80 62 80 Q12 80 6 40 Z" fill="#B88A4A"/>
+        <path d="M14 52 H110 M20 64 H104" fill="none" stroke="#7a5532" stroke-width="1.6" stroke-dasharray="5 4"/>
+        <path d="M6 40 H118 Q112 80 62 80 Q12 80 6 40 Z" fill="none" stroke="#F6EDD3" stroke-width="1.6" stroke-dasharray="4 3"/>
+      </svg>
 </div>
 
 <div class="sky-ctl" role="group" aria-label="Sky controls">
@@ -747,7 +1070,6 @@ footer svg { width: 44px; height: 40px; display: block; margin: 0 auto 6px; }
   <button type="button" id="wxBtn" aria-label="Change weather">আবহাওয়া ↻</button>
 </div>
 
-<script src="vendor/opentype.min.js"></script>
 <script>
 (function () {
   'use strict';
@@ -755,6 +1077,7 @@ footer svg { width: 44px; height: 40px; display: block; margin: 0 auto 6px; }
   var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   var $ = function (id) { return document.getElementById(id); };
   var NS = 'http://www.w3.org/2000/svg';
+  var NOKSHI = window.NOKSHI = { reduce: reduce, horizon: .72 };
   var bnNum = function (s) { return String(s).replace(/\d/g, function (d) { return '০১২৩৪৫৬৭৮৯'[d]; }); };
 
   /* ── stitched section headings ── */
@@ -777,16 +1100,16 @@ footer svg { width: 44px; height: 40px; display: block; margin: 0 auto 6px; }
 
 
 
+  var NAME_OUTLINE = 'M70.46 73.52L70.46 73.52Q70.46 80.66 63.66 85.78Q56.85 90.91 48.12 90.91Q39.38 90.91 34.05 86.58Q28.71 82.26 28.71 77.64Q28.71 73.02 31.32 73.02L31.32 73.02Q33.33 73.02 35.52 75.03Q37.70 77.05 40.43 79.06Q43.16 81.08 46.61 81.08Q50.05 81.08 54.42 78.22Q58.79 75.37 58.79 73.44Q58.79 71.50 54.04 66.97Q49.29 62.43 44.55 57.60Q39.80 52.77 39.80 50.13Q39.80 47.48 40.77 44.37Q41.73 41.26 43.16 40.09L43.16 40.09Q47.70 35.64 54.88 32.40Q62.06 29.17 67.52 29.17L67.52 29.17Q70.71 29.17 72.81 31.90Q74.91 34.63 74.91 37.57L74.91 37.57Q74.91 38.74 73.02 39.46Q71.13 40.17 67.56 40.93Q63.99 41.68 60.30 43.11L60.30 43.11Q51.73 46.30 51.73 48.49L51.73 48.49Q51.73 49.50 54.67 52.14Q57.61 54.79 61.10 57.69Q64.58 60.58 67.52 64.99Q70.46 69.40 70.46 73.52ZM87.51 27.66L87.51 27.66Q87.51 24.13 90.29 24.13L90.29 24.13Q92.55 24.13 95.49 27.91Q98.43 31.69 98.43 34.38Q98.43 37.06 97.34 41.94Q96.25 46.81 95.12 50.84Q93.98 54.87 91.71 62.31Q89.45 69.74 88.61 72.68L88.61 72.68Q94.07 61.59 100.16 54.62Q106.25 47.65 110.36 47.65L110.36 47.65Q112.97 47.65 116.33 52.23Q119.69 56.80 119.69 60.46Q119.69 64.11 118.34 71.08Q117.00 78.06 113.64 84.52Q110.28 90.99 106.75 90.99L106.75 90.99Q103.98 90.99 103.98 87.04L103.98 87.04Q103.98 84.19 105.66 77.72L105.66 77.72Q108.09 68.06 108.09 65.96Q108.09 63.86 107.42 63.86L107.42 63.86Q102.55 63.86 93.14 80.07L93.14 80.07Q89.95 85.62 87.81 88.30Q85.67 90.99 83.73 90.99Q81.80 90.99 79.07 87.88Q76.34 84.78 76.34 83.05Q76.34 81.33 77.06 77.97Q77.77 74.61 79.24 68.40Q80.71 62.18 84.11 45.84Q87.51 29.50 87.51 27.66ZM160.01 67.14L160.01 67.14Q161.52 68.48 161.52 69.57Q161.52 70.66 160.51 74.11Q159.50 77.55 159.17 79.44Q158.83 81.33 158.62 82.42Q158.41 83.52 158.33 84.15Q158.24 84.78 158.03 85.70Q157.82 86.62 157.70 87.17Q157.57 87.72 157.36 88.43Q157.15 89.14 156.90 89.52Q156.65 89.90 156.31 90.32L156.31 90.32Q155.81 90.99 154.63 90.99Q153.45 90.99 151.73 88.64Q150.01 86.29 149.17 82.93L149.17 82.93Q141.27 90.99 135.90 90.99L135.90 90.99Q132.29 90.99 128.09 87.00Q123.89 83.01 123.89 79.02Q123.89 75.03 127.50 67.64Q131.11 60.25 137.37 53.95Q143.63 47.65 149.76 47.65L149.76 47.65Q153.29 47.65 157.91 51.76Q162.53 55.88 162.53 59.28Q162.53 62.68 160.01 67.14ZM135.56 80.41L135.56 80.41Q138.92 80.41 144.51 75.83Q150.09 71.25 151.44 64.28L151.44 64.28Q151.52 63.27 152.87 63.10L152.87 63.10Q152.61 58.32 151.27 58.32L151.27 58.32Q147.91 58.32 143.75 62.68Q139.59 67.05 136.95 72.01Q134.30 76.96 134.30 79.32L134.30 79.32Q134.30 79.99 134.51 80.20Q134.72 80.41 135.56 80.41ZM223.68 47.65L223.68 47.65Q226.95 47.65 229.14 52.02Q231.32 56.38 231.32 60.00Q231.32 63.61 229.94 70.71Q228.55 77.80 225.57 84.40Q222.59 90.99 219.14 90.99L219.14 90.99Q216.37 90.99 216.37 87.21Q216.37 83.43 218.55 74.86Q220.74 66.30 220.74 63.61Q220.74 60.92 219.90 60.92L219.90 60.92Q218.13 60.92 215.70 64.78Q213.26 68.65 209.86 75.12Q206.46 81.58 205.62 83.43Q204.78 85.28 204.23 86.37Q203.69 87.46 203.01 88.64L203.01 88.64Q200.33 93.09 195.87 88.64L195.87 88.64Q193.61 86.37 193.61 84.52L193.61 84.52Q193.61 84.19 194.99 78.10Q196.38 72.01 196.38 64.20L196.38 64.20Q196.38 60.92 195.62 60.92L195.62 60.92Q194.61 60.92 193.27 62.94Q191.93 64.95 189.15 70.24Q186.38 75.54 184.37 78.98L184.37 78.98Q177.31 90.99 173.61 90.99L173.61 90.99Q171.77 90.99 169.04 87.88Q166.31 84.78 166.31 83.14Q166.31 81.50 168.20 75.24Q170.09 68.98 170.63 61.93Q171.18 54.87 171.64 50.92Q172.10 46.98 173.61 46.98L173.61 46.98Q176.81 46.98 179.79 49.62Q182.77 52.27 182.77 54.45L182.77 54.45Q182.77 59.41 179.16 71.76L179.16 71.76Q185.04 57.73 189.07 52.77L189.07 52.77Q193.35 47.65 197.30 47.65L197.30 47.65Q199.49 47.65 202.72 51.68Q205.95 55.71 205.95 59.20Q205.95 62.68 205.87 65.29L205.87 65.29Q208.47 58.74 213.77 53.19Q219.06 47.65 223.68 47.65ZM244.17 37.15Q244.17 34.96 246.15 32.65Q248.12 30.34 250.01 30.34Q251.90 30.34 254.51 34.88Q257.11 39.42 257.11 41.47Q257.11 43.53 255.77 44.62Q254.42 45.72 252.99 45.72L252.99 45.72Q250.56 45.72 247.37 42.52Q244.17 39.33 244.17 37.15ZM245.43 47.65L245.43 47.65Q248.37 47.65 250.68 51.01Q252.99 54.37 252.99 57.48L252.99 57.48Q252.99 59.07 250.10 68.94Q247.20 78.81 244.34 87.63L244.34 87.63Q243.33 90.91 240.23 90.91L240.23 90.91Q238.38 90.91 236.99 89.52Q235.61 88.14 235.61 85.91Q235.61 83.68 237.75 74.82Q239.89 65.96 241.02 59.70Q242.16 53.44 243.12 50.55Q244.09 47.65 245.43 47.65ZM314.31 47.65L314.31 47.65Q317.59 47.65 319.77 52.02Q321.96 56.38 321.96 60.00Q321.96 63.61 320.57 70.71Q319.19 77.80 316.20 84.40Q313.22 90.99 309.78 90.99L309.78 90.99Q307.01 90.99 307.01 87.21Q307.01 83.43 309.19 74.86Q311.37 66.30 311.37 63.61Q311.37 60.92 310.53 60.92L310.53 60.92Q308.77 60.92 306.33 64.78Q303.90 68.65 300.50 75.12Q297.09 81.58 296.25 83.43Q295.41 85.28 294.87 86.37Q294.32 87.46 293.65 88.64L293.65 88.64Q290.96 93.09 286.51 88.64L286.51 88.64Q284.24 86.37 284.24 84.52L284.24 84.52Q284.24 84.19 285.63 78.10Q287.01 72.01 287.01 64.20L287.01 64.20Q287.01 60.92 286.26 60.92L286.26 60.92Q285.25 60.92 283.91 62.94Q282.56 64.95 279.79 70.24Q277.02 75.54 275.00 78.98L275.00 78.98Q267.95 90.99 264.25 90.99L264.25 90.99Q262.40 90.99 259.67 87.88Q256.94 84.78 256.94 83.14Q256.94 81.50 258.83 75.24Q260.72 68.98 261.27 61.93Q261.81 54.87 262.28 50.92Q262.74 46.98 264.25 46.98L264.25 46.98Q267.44 46.98 270.42 49.62Q273.41 52.27 273.41 54.45L273.41 54.45Q273.41 59.41 269.79 71.76L269.79 71.76Q275.67 57.73 279.71 52.77L279.71 52.77Q283.99 47.65 287.94 47.65L287.94 47.65Q290.12 47.65 293.36 51.68Q296.59 55.71 296.59 59.20Q296.59 62.68 296.51 65.29L296.51 65.29Q299.11 58.74 304.40 53.19Q309.69 47.65 314.31 47.65ZM404.45 87.88L404.45 87.88Q404.45 91.33 399.66 91.33L399.66 91.33Q393.11 91.33 385.92 84.52Q378.74 77.72 375.72 70.33L375.72 70.33Q374.37 74.36 373.87 75.79Q373.37 77.22 372.36 80.32Q371.35 83.43 370.80 84.94Q370.26 86.46 369.59 88.14L369.59 88.14Q368.33 91.33 367.15 91.33L367.15 91.33Q365.22 91.33 362.49 88.09Q359.76 84.86 359.76 82.84Q359.76 80.83 361.69 75.37L361.69 75.37Q367.40 58.65 368.24 44.88L368.24 44.88Q366.65 43.62 365.39 41.35Q364.13 39.08 364.13 37.57L364.13 37.57Q364.13 35.05 370.64 32.28Q377.15 29.50 385.67 29.50Q394.20 29.50 399.91 33.54Q405.62 37.57 405.62 44.04L405.62 44.04Q405.62 48.82 402.81 53.23Q399.99 57.64 396.68 60.12Q393.36 62.60 390.54 64.62Q387.73 66.63 387.73 67.22L387.73 67.22Q387.73 69.24 389.07 71.04Q390.42 72.85 392.85 75.24Q395.29 77.64 397.05 79.27Q398.82 80.91 399.95 82.00Q401.09 83.10 402.18 84.27L402.18 84.27Q404.45 86.46 404.45 87.88ZM392.69 44.88L392.69 44.88Q392.69 41.35 385.80 41.35L385.80 41.35Q382.52 41.35 377.99 43.20L377.99 43.20Q380.09 46.39 380.09 49.08L380.09 49.08Q380.09 53.95 378.74 59.83L378.74 59.83Q379.67 59.16 382.19 57.43Q384.71 55.71 386.09 54.66Q387.48 53.61 389.24 51.93L389.24 51.93Q392.69 48.66 392.69 44.88ZM447.03 63.36Q447.03 67.47 441.45 70.75Q435.86 74.02 429.98 74.02Q424.10 74.02 420.32 73.18L420.32 73.18Q419.57 75.45 419.57 77.72Q419.57 79.99 420.32 80.95Q421.08 81.92 424.10 81.92L424.10 81.92Q430.40 81.92 434.90 80.74Q439.39 79.57 439.56 79.57L439.56 79.57Q443.00 79.57 443.00 81.84L443.00 81.84Q443.00 85.11 437.58 88.05Q432.17 90.99 425.07 90.99Q417.97 90.99 413.69 86.54Q409.40 82.09 409.40 76.00Q409.40 69.91 412.97 63.27Q416.54 56.64 421.92 52.14Q427.29 47.65 432.63 47.65Q437.96 47.65 442.50 52.90Q447.03 58.15 447.03 63.36L447.03 63.36ZM437.29 62.01Q437.29 61.17 435.53 59.58Q433.76 57.98 432.21 57.98Q430.65 57.98 428.22 60.21Q425.78 62.43 423.60 65.96L423.60 65.96Q424.35 66.04 425.78 66.04L425.78 66.04Q437.29 66.04 437.29 62.01L437.29 62.01ZM462.83 80.32L462.83 80.32L481.14 79.65Q482.90 79.65 484.25 80.45Q485.59 81.25 485.59 82.84L485.59 82.84Q485.59 86.79 478.11 88.93Q470.64 91.08 459.55 91.08L459.55 91.08Q455.52 91.08 451.91 87.46Q448.29 83.85 448.29 81.54Q448.29 79.23 452.58 75.70Q456.86 72.18 461.94 69.19Q467.03 66.21 471.31 63.48Q475.59 60.75 475.59 59.83Q475.59 58.90 471.06 58.90Q466.52 58.90 463.67 59.41Q460.81 59.91 459.05 59.91Q457.28 59.91 455.01 57.01Q452.75 54.12 452.75 52.44L452.75 52.44Q452.75 50.08 456.99 48.87Q461.23 47.65 466.44 47.65Q471.65 47.65 477.78 49.08L477.78 49.08Q480.55 49.83 483.11 53.36Q485.67 56.89 485.67 58.82L485.67 58.82Q485.67 62.35 482.02 66.25Q478.37 70.16 474.00 72.76Q469.63 75.37 465.98 77.51Q462.32 79.65 462.32 80.07L462.32 80.07Q462.32 80.32 462.83 80.32ZM526.41 67.14L526.41 67.14Q527.93 68.48 527.93 69.57Q527.93 70.66 526.92 74.11Q525.91 77.55 525.57 79.44Q525.24 81.33 525.03 82.42Q524.82 83.52 524.73 84.15Q524.65 84.78 524.44 85.70Q524.23 86.62 524.10 87.17Q523.98 87.72 523.77 88.43Q523.56 89.14 523.31 89.52Q523.05 89.90 522.72 90.32L522.72 90.32Q522.21 90.99 521.04 90.99Q519.86 90.99 518.14 88.64Q516.42 86.29 515.58 82.93L515.58 82.93Q507.68 90.99 502.31 90.99L502.31 90.99Q498.69 90.99 494.49 87.00Q490.29 83.01 490.29 79.02Q490.29 75.03 493.91 67.64Q497.52 60.25 503.78 53.95Q510.03 47.65 516.17 47.65L516.17 47.65Q519.69 47.65 524.31 51.76Q528.93 55.88 528.93 59.28Q528.93 62.68 526.41 67.14ZM501.97 80.41L501.97 80.41Q505.33 80.41 510.92 75.83Q516.50 71.25 517.85 64.28L517.85 64.28Q517.93 63.27 519.27 63.10L519.27 63.10Q519.02 58.32 517.68 58.32L517.68 58.32Q514.32 58.32 510.16 62.68Q506.00 67.05 503.36 72.01Q500.71 76.96 500.71 79.32L500.71 79.32Q500.71 79.99 500.92 80.20Q501.13 80.41 501.97 80.41Z';
   /* ── a needle slowly stitches the outline of the name; the letters stay readable throughout ── */
   (function () {
     var host = $('nameSew'), needle = $('needle');
-    if (!host || !window.opentype) return;
+    if (!host) return;
     var svg = host.ownerSVGElement, body = $('needleBody'), thread = $('thread');
     var NL = 53; // needle length, eye at 0, tip at NL (needle-local x axis)
-    opentype.load('vendor/Kalam-Bold.ttf', function (err, font) {
-      if (err) return;
-      var size = 84, w = font.getAdvanceWidth('Shamim Reza', size);
-      var d = font.getPath('Shamim Reza', 280 - w / 2, 92, size).toPathData(2);
+    // "Shamim Reza" in Kalam Bold, 84px, centred at 280: outline taken from the font once, ahead of time
+    (function () {
+      var d = NAME_OUTLINE;
       var fill = document.createElementNS(NS, 'path');
       fill.setAttribute('class', 'fill'); fill.setAttribute('d', d);
       host.appendChild(fill);
@@ -888,7 +1211,7 @@ footer svg { width: 44px; height: 40px; display: block; margin: 0 auto 6px; }
       }
       draw(rest, null, 1);
       requestAnimationFrame(frame);
-    });
+    })();
   })();
 
   /* ── kantha cloth textures (running stitch rows, lotus medallion, small buti) ── */
@@ -1109,7 +1432,7 @@ footer svg { width: 44px; height: 40px; display: block; margin: 0 auto 6px; }
   function render() {
     var min = override == null ? nowMin() : override;
     var s = solar(min), w = WX[wxKey];
-    var vw = innerWidth, vh = innerHeight, horizon = vh * .72;
+    var vw = innerWidth, vh = innerHeight, horizon = vh * NOKSHI.horizon;
 
     var sky = skyAt(s.e);
     if (s.h > 0 && s.e < 10 && s.e > -8) sky[1] = mix(sky[1], '#d0688c', .25); // dusk is pinker than dawn
@@ -1160,6 +1483,9 @@ footer svg { width: 44px; height: 40px; display: block; margin: 0 auto 6px; }
     $('skyLabel').textContent = label;
     if (override == null) $('timeRange').value = Math.round(min);
     fxState.night = night; fxState.day = day;
+    // the 3D village (walk.js) lights itself from the same sky
+    NOKSHI.sky = { e: s.e, h: s.h, day: day, night: night, golden: golden, grey: w.grey, dark: w.dark, fog: w.fog, rain: w.rain, wind: w.wind ? 1 : 0, top: sky[0], mid: sky[1], bot: sky[2], cloud: cloudCol };
+    if (NOKSHI.onSky) NOKSHI.onSky(NOKSHI.sky);
     if (!running && drops) { running = true; requestAnimationFrame(tick); }
   }
 
@@ -1235,25 +1561,6 @@ footer svg { width: 44px; height: 40px; display: block; margin: 0 auto 6px; }
 
   function applyWeather() { buildClouds(); render(); setupFx(); lightning(); }
 
-  /* ── parallax: village sides drift apart and sink at different speeds ── */
-  var layers = [
-    { el: $('far'),   x: 0,     y: .05 },
-    { el: $('lMid'),  x: -.06,  y: .10 },
-    { el: $('rMid'),  x: .06,   y: .10 },
-    { el: $('lNear'), x: -.16,  y: .2 },
-    { el: $('rNear'), x: .16,   y: .2 }
-  ];
-  var ticking = false;
-  function parallax() {
-    ticking = false;
-    var y = scrollY, max = innerWidth * .12;
-    layers.forEach(function (L) {
-      var dx = Math.max(-max, Math.min(max, y * L.x));
-      L.el.style.transform = 'translate3d(' + dx.toFixed(1) + 'px,' + (y * L.y).toFixed(1) + 'px,0)';
-    });
-  }
-  if (!reduce) addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(parallax); } }, { passive: true });
-
   /* ── controls ── */
   var range = $('timeRange'), live = $('liveBtn');
   range.addEventListener('input', function () { override = +range.value; live.setAttribute('aria-pressed', 'false'); render(); setupFx(); });
@@ -1263,12 +1570,136 @@ footer svg { width: 44px; height: 40px; display: block; margin: 0 auto 6px; }
   var pageTitle = document.title;
   document.addEventListener('visibilitychange', function () { document.title = document.hidden ? 'আবার আসবেন | Shamim Reza' : pageTitle; });
 
-  addEventListener('resize', function () { sizeCanvas(); render(); parallax(); });
+  addEventListener('resize', function () { sizeCanvas(); render(); });
   if (override != null) live.setAttribute('aria-pressed', 'false');
   sizeCanvas();
   applyWeather();
-  parallax();
   setInterval(function () { if (override == null) render(); }, 30000);
+})();
+</script>
+<script>
+/* chapters, and the two KarbarX demos you can try by hand */
+(function () {
+  'use strict';
+  var NK = window.NOKSHI || (window.NOKSHI = {});
+  var scenes = [].slice.call(document.querySelectorAll('.s3'));
+  var nav = document.getElementById('chapters');
+  var links = [].slice.call(nav.querySelectorAll('a'));
+  var current = -1;
+
+  // walk.js calls this as you stop at each cloth; without the walk, scrolling does
+  NK.setChapter = function (i) {
+    if (i === current || !scenes[i]) return;
+    current = i;
+    links.forEach(function (a) { a.removeAttribute('aria-current'); });
+    var a = links.filter(function (l) { return l.getAttribute('href') === '#' + scenes[i].id; })[0];
+    if (!a) return;
+    a.setAttribute('aria-current', 'location');
+    var left = a.offsetLeft - (nav.clientWidth - a.offsetWidth) / 2;
+    nav.scrollTo({ left: left, behavior: NK.reduce ? 'auto' : 'smooth' });
+    if (history.replaceState) history.replaceState(null, '', i ? '#' + scenes[i].id : location.pathname + location.search);
+  };
+  addEventListener('load', function () {
+    if (document.documentElement.classList.contains('loop3d')) return;
+    // fonts and images have settled: land on the chapter in the address again, then follow the scroll
+    var at = location.hash && document.getElementById(location.hash.slice(1));
+    if (at && scenes.indexOf(at) > 0) { at.scrollIntoView(); NK.setChapter(scenes.indexOf(at)); }
+    if (!('IntersectionObserver' in window)) return;
+    var skip = !!at;
+    var io = new IntersectionObserver(function (es) {
+      if (document.documentElement.classList.contains('loop3d')) return io.disconnect();
+      if (skip) { skip = false; return; } // its first report is about where you were before the jump
+      es.forEach(function (e) { if (e.isIntersecting) NK.setChapter(scenes.indexOf(e.target)); });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    scenes.forEach(function (el) { io.observe(el); });
+  });
+
+  /* auto call: answer as the customer would */
+  var call = document.getElementById('callDemo');
+  if (call) {
+    var heard = call.querySelector('.heard'), keys = [].slice.call(call.querySelectorAll('.keys button'));
+    var said = {
+      1: 'Pressed 1: “I will pay today.” The promise goes on his ledger, and the payment closes the collection by itself.',
+      2: 'Pressed 2: “I will pay in 3 days.” The date lands on the shop’s collection list. Nobody had to make the call.',
+      3: 'Pressed 3: “Next week.” His payment score drops, and the owner sees it on the memo before giving him credit again.'
+    };
+    keys.forEach(function (b) {
+      b.addEventListener('click', function () {
+        keys.forEach(function (k) { k.setAttribute('aria-pressed', String(k === b)); });
+        heard.textContent = said[b.dataset.k];
+      });
+    });
+  }
+
+  /* visualizer: a floor in true perspective, re-tiled and re-painted on tap */
+  var viz = document.getElementById('vizDemo');
+  if (viz) {
+    var NS = 'http://www.w3.org/2000/svg', grid = viz.querySelector('.r-grid'), room = viz.querySelector('.room'), calc = viz.querySelector('.calc');
+    var TILES = [
+      { name: 'Marble 24×24', c: '#E9E1CF', alt: '#F4EEE2', cols: 5, rows: 6, sft: 4, box: 4 },
+      { name: 'Terracotta 12×24', c: '#B8683F', alt: '#A95C36', cols: 10, rows: 6, sft: 2, box: 8 },
+      { name: 'Slate 12×12', c: '#56616B', alt: '#4B555E', cols: 10, rows: 12, sft: 1, box: 10 }
+    ];
+    var PAINT = [['#E7B7AE', 'Shapla'], ['#EEE4CC', 'Kashphul'], ['#9DBB7E', 'Dhankhet']];
+    var tile = 0, paint = 0;
+    // floor: back edge y=112 (x 70..230), front edge y=190 (x 0..300), vanishing point (150, 22.9)
+    var VX = 150, HY = 22.9, ZB = 300 / 160;
+    function pt(c, u) { var z = ZB + (1 - ZB) * u, k = 1 / z; return (VX + (c * 300 - VX) * k).toFixed(1) + ' ' + (HY + 167.1 * k).toFixed(1); }
+    function render() {
+      var t = TILES[tile], g = '';
+      for (var j = 0; j < t.rows; j++) for (var i = 0; i < t.cols; i++) {
+        var c0 = i / t.cols, c1 = (i + 1) / t.cols, u0 = j / t.rows, u1 = (j + 1) / t.rows;
+        g += '<path fill="' + ((i + j) % 2 ? t.alt : t.c) + '" d="M' + pt(c0, u0) + ' L' + pt(c1, u0) + ' L' + pt(c1, u1) + ' L' + pt(c0, u1) + ' Z"/>';
+      }
+      grid.innerHTML = g;
+      room.style.setProperty('--wall', PAINT[paint][0]);
+      var pcs = Math.ceil(120 / t.sft), boxes = Math.ceil(pcs / t.box);
+      calc.textContent = 'Floor 10×12 ft in ' + t.name + ': ' + pcs + ' pieces, ' + boxes + ' boxes. Back wall in ' + PAINT[paint][1] + ', two coats: about 2 litres.';
+    }
+    function pick(attr, set) {
+      var btns = [].slice.call(viz.querySelectorAll('[' + attr + ']'));
+      btns.forEach(function (b) {
+        b.addEventListener('click', function () {
+          btns.forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+          set(+b.getAttribute(attr)); render();
+        });
+      });
+    }
+    pick('data-tile', function (v) { tile = v; });
+    pick('data-paint', function (v) { paint = v; });
+    render();
+  }
+})();
+</script>
+<script>
+/* the 3D walk: loaded after the page is up, skipped on slow or data-saving connections, and off when asked */
+(function () {
+  'use strict';
+  var NK = window.NOKSHI || {}, pref = null;
+  try { pref = localStorage.getItem('nokshi-view'); } catch (e) {}
+  var c = navigator.connection || {}, slow = !!c.saveData || /(^|-)2g$/.test(c.effectiveType || '');
+  var plain = pref === 'plain' || (slow && pref !== 'walk');
+  var btn = document.getElementById('viewBtn');
+  if (!NK.reduce && btn) {
+    btn.parentNode.hidden = false;
+    btn.textContent = plain ? 'Village walk' : 'Plain view';
+    btn.addEventListener('click', function () {
+      try { localStorage.setItem('nokshi-view', plain ? 'walk' : 'plain'); } catch (e) {}
+      location.reload();
+    });
+  }
+  if (NK.reduce || plain) {
+    // keep your place: after a switch the browser does not jump to the chapter in the address on its own
+    var at = location.hash && document.getElementById(location.hash.slice(1));
+    if (at) { if ('scrollRestoration' in history) history.scrollRestoration = 'manual'; at.scrollIntoView(); }
+    return;
+  }
+  function go() {
+    ['vendor/three.min.js', 'vendor/lenis.min.js', 'walk.js'].forEach(function (src) {
+      var el = document.createElement('script'); el.src = src; el.async = false; document.body.appendChild(el);
+    });
+  }
+  if (document.readyState === 'complete') go(); else addEventListener('load', go);
 })();
 </script>
 </body>
